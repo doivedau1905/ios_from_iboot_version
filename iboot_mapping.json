@@ -1,0 +1,4947 @@
+[
+    {
+        "iboot_version": "iBoot-33.5",
+        "ios_version": "1.0 factory",
+        "build_number": "1A282j"
+    },
+    {
+        "iboot_version": "iBoot-87.1",
+        "ios_version": "1.0 factory",
+        "build_number": "1A396b"
+    },
+    {
+        "iboot_version": "iBoot-99",
+        "ios_version": "1.0 factory",
+        "build_number": "1A420"
+    },
+    {
+        "iboot_version": "iBoot-115.6",
+        "ios_version": "1.0 factory",
+        "build_number": "1A469d"
+    },
+    {
+        "iboot_version": "iBoot-159",
+        "ios_version": "1.0",
+        "build_number": "1A543a"
+    },
+    {
+        "iboot_version": "iBoot-159",
+        "ios_version": "1.0.1",
+        "build_number": "1C25"
+    },
+    {
+        "iboot_version": "iBoot-159",
+        "ios_version": "1.0.2",
+        "build_number": "1C28"
+    },
+    {
+        "iboot_version": "iBoot-165",
+        "ios_version": "1.0 factory",
+        "build_number": "2A539i"
+    },
+    {
+        "iboot_version": "iBoot-204",
+        "ios_version": "1.1",
+        "build_number": "3A100 & 3A101"
+    },
+    {
+        "iboot_version": "iBoot-204",
+        "ios_version": "1.1.1",
+        "build_number": "3A109a"
+    },
+    {
+        "iboot_version": "iBoot-204.0.2",
+        "ios_version": "1.1.1",
+        "build_number": "3A110a"
+    },
+    {
+        "iboot_version": "iBoot-204.2.9",
+        "ios_version": "1.1.2",
+        "build_number": "3B48b"
+    },
+    {
+        "iboot_version": "iBoot-204.3.14",
+        "ios_version": "1.1.3",
+        "build_number": "4A93"
+    },
+    {
+        "iboot_version": "iBoot-204.3.14",
+        "ios_version": "1.1.4",
+        "build_number": "4A102"
+    },
+    {
+        "iboot_version": "iBoot-204.3.16",
+        "ios_version": "1.1.5",
+        "build_number": "4B1"
+    },
+    {
+        "iboot_version": "iBoot-253",
+        "ios_version": "?",
+        "build_number": "?"
+    },
+    {
+        "iboot_version": "?",
+        "ios_version": "1.2 beta",
+        "build_number": "5A147p"
+    },
+    {
+        "iboot_version": "iBoot-294",
+        "ios_version": "2.0 beta 2",
+        "build_number": "5A225c"
+    },
+    {
+        "iboot_version": "iBoot-304",
+        "ios_version": "2.0 beta 3",
+        "build_number": "5A240d"
+    },
+    {
+        "iboot_version": "iBoot-311",
+        "ios_version": "2.0 beta 4",
+        "build_number": "5A258f"
+    },
+    {
+        "iboot_version": "?",
+        "ios_version": "2.0 beta 5",
+        "build_number": "5A274d"
+    },
+    {
+        "iboot_version": "?",
+        "ios_version": "2.0 beta 6 Pre-release",
+        "build_number": "5A292g"
+    },
+    {
+        "iboot_version": "?",
+        "ios_version": "2.0 beta 6",
+        "build_number": "5A308"
+    },
+    {
+        "iboot_version": "?",
+        "ios_version": "2.0 beta 7",
+        "build_number": "5A331"
+    },
+    {
+        "iboot_version": "iBoot-320.19",
+        "ios_version": "2.0 GM",
+        "build_number": "5A345"
+    },
+    {
+        "iboot_version": "iBoot-320.20",
+        "ios_version": "2.0",
+        "build_number": "5A347"
+    },
+    {
+        "iboot_version": "iBoot-320.20",
+        "ios_version": "2.0.1",
+        "build_number": "5B108"
+    },
+    {
+        "iboot_version": "iBoot-320.20",
+        "ios_version": "2.0.2",
+        "build_number": "5C1"
+    },
+    {
+        "iboot_version": "?",
+        "ios_version": "2.1 beta",
+        "build_number": "5F90"
+    },
+    {
+        "iboot_version": "iBoot-385.22",
+        "ios_version": "2.1",
+        "build_number": "5F137"
+    },
+    {
+        "iboot_version": "iBoot-385.22",
+        "ios_version": "2.1.1",
+        "build_number": "5F138"
+    },
+    {
+        "iboot_version": "?",
+        "ios_version": "2.2 beta",
+        "build_number": "5G29"
+    },
+    {
+        "iboot_version": "iBoot-385.49",
+        "ios_version": "2.2",
+        "build_number": "5G77 & 5G77a"
+    },
+    {
+        "iboot_version": "iBoot-385.49",
+        "ios_version": "2.2.1",
+        "build_number": "5H11 & 5H11a"
+    },
+    {
+        "iboot_version": "iBoot-573.1",
+        "ios_version": "3.0 beta",
+        "build_number": "7A238j"
+    },
+    {
+        "iboot_version": "iBoot-594.2~1",
+        "ios_version": "3.0 beta 2",
+        "build_number": "7A259g"
+    },
+    {
+        "iboot_version": "iBoot-596.6~3",
+        "ios_version": "3.0 beta 3",
+        "build_number": "7A280f"
+    },
+    {
+        "iboot_version": "iBoot-596.16~2",
+        "ios_version": "3.0 beta 4",
+        "build_number": "7A300g"
+    },
+    {
+        "iboot_version": "iBoot-596.20~1",
+        "ios_version": "3.0 beta 5",
+        "build_number": "7A312g"
+    },
+    {
+        "iboot_version": "iBoot-596.24~1",
+        "ios_version": "3.0",
+        "build_number": "7A341"
+    },
+    {
+        "iboot_version": "iBoot-596.24~1",
+        "ios_version": "3.0.1",
+        "build_number": "7A400"
+    },
+    {
+        "iboot_version": "iBoot-636.26~2",
+        "ios_version": "3.1 beta",
+        "build_number": "7C97d"
+    },
+    {
+        "iboot_version": "iBoot-636.35~1",
+        "ios_version": "3.1 beta 2",
+        "build_number": "7C106c"
+    },
+    {
+        "iboot_version": "iBoot-636.47~1",
+        "ios_version": "3.1 beta 3",
+        "build_number": "7C116a"
+    },
+    {
+        "iboot_version": "iBoot-636.65~2",
+        "ios_version": "3.1",
+        "build_number": "7C144"
+    },
+    {
+        "iboot_version": "iBoot-636.66~1",
+        "ios_version": "3.1.1",
+        "build_number": "7C145 & 7C146"
+    },
+    {
+        "iboot_version": "iBoot-636.66~5",
+        "ios_version": "3.1.2",
+        "build_number": "7D11"
+    },
+    {
+        "iboot_version": "iBoot-636.66.33~4",
+        "ios_version": "3.1.3",
+        "build_number": "7E18"
+    },
+    {
+        "iboot_version": "iBoot-817.28~18",
+        "ios_version": "3.2",
+        "build_number": "7B367"
+    },
+    {
+        "iboot_version": "iBoot-817.29~2",
+        "ios_version": "3.2.1",
+        "build_number": "7B405"
+    },
+    {
+        "iboot_version": "iBoot-817.29~2",
+        "ios_version": "3.2.2",
+        "build_number": "7B500"
+    },
+    {
+        "iboot_version": "iBoot-770",
+        "ios_version": "4.0 factory",
+        "build_number": "8A133"
+    },
+    {
+        "iboot_version": "iBoot-803",
+        "ios_version": "4.0",
+        "build_number": "?"
+    },
+    {
+        "iboot_version": "iBoot-822.2.1",
+        "ios_version": "4.0 factory",
+        "build_number": "8A2180g"
+    },
+    {
+        "iboot_version": "iBoot-872~12",
+        "ios_version": "4.0 beta",
+        "build_number": "8A230m"
+    },
+    {
+        "iboot_version": "iBoot-889.3~2",
+        "ios_version": "4.0 beta 2",
+        "build_number": "8A248c"
+    },
+    {
+        "iboot_version": "iBoot-889.12~2",
+        "ios_version": "4.0 beta 3",
+        "build_number": "8A260b"
+    },
+    {
+        "iboot_version": "iBoot-889.19~1",
+        "ios_version": "4.0 beta 4",
+        "build_number": "8A274b"
+    },
+    {
+        "iboot_version": "iBoot-889.24~4",
+        "ios_version": "4.0 GM",
+        "build_number": "8A293"
+    },
+    {
+        "iboot_version": "iBoot-889.24~4",
+        "ios_version": "4.0",
+        "build_number": "8A293"
+    },
+    {
+        "iboot_version": "iBoot-889.24~4",
+        "ios_version": "4.0.1",
+        "build_number": "8A306"
+    },
+    {
+        "iboot_version": "iBoot-889.24~4",
+        "ios_version": "4.0.2",
+        "build_number": "8A400"
+    },
+    {
+        "iboot_version": "iBoot-931.18.1~1",
+        "ios_version": "4.1 beta",
+        "build_number": "8B5080c"
+    },
+    {
+        "iboot_version": "iBoot-931.18.15~2",
+        "ios_version": "4.1 beta 2",
+        "build_number": "8B5091b"
+    },
+    {
+        "iboot_version": "iBoot-931.18.27~1",
+        "ios_version": "4.1",
+        "build_number": "8B117 & 8B118"
+    },
+    {
+        "iboot_version": "iBoot-931.67~2",
+        "ios_version": "4.2 beta",
+        "build_number": "8C5091e"
+    },
+    {
+        "iboot_version": "iBoot-931.71.80~1",
+        "ios_version": "4.2 beta 2",
+        "build_number": "8C5101c"
+    },
+    {
+        "iboot_version": "iBoot-931.71.13~3",
+        "ios_version": "4.2 beta 3",
+        "build_number": "8C5115c"
+    },
+    {
+        "iboot_version": "iBoot-931.71.16~9",
+        "ios_version": "4.2 GM",
+        "build_number": "8C134"
+    },
+    {
+        "iboot_version": "iBoot-931.71.16~9",
+        "ios_version": "4.2 GM 2",
+        "build_number": "8C134b"
+    },
+    {
+        "iboot_version": "iBoot-931.71.16~9",
+        "ios_version": "4.2.1 GM",
+        "build_number": "8C148"
+    },
+    {
+        "iboot_version": "iBoot-931.71.16~9",
+        "ios_version": "4.2.1",
+        "build_number": "8C148 & 8C148a"
+    },
+    {
+        "iboot_version": "iBoot-931.72.14~6",
+        "ios_version": "4.2.5",
+        "build_number": "8E128"
+    },
+    {
+        "iboot_version": "iBoot-931.72.14~6",
+        "ios_version": "4.2.6",
+        "build_number": "8E200"
+    },
+    {
+        "iboot_version": "iBoot-931.72.14~6",
+        "ios_version": "4.2.7",
+        "build_number": "8E303"
+    },
+    {
+        "iboot_version": "iBoot-931.72.14~6",
+        "ios_version": "4.2.8",
+        "build_number": "8E401"
+    },
+    {
+        "iboot_version": "iBoot-931.72.14~10",
+        "ios_version": "4.2.9",
+        "build_number": "8E501"
+    },
+    {
+        "iboot_version": "iBoot-931.72.14~10",
+        "ios_version": "4.2.10",
+        "build_number": "8E600"
+    },
+    {
+        "iboot_version": "iBoot-1072.33~1",
+        "ios_version": "4.3 beta",
+        "build_number": "8F5148b"
+    },
+    {
+        "iboot_version": "iBoot-1072.38~2",
+        "ios_version": "4.3 beta 2",
+        "build_number": "8F5153d"
+    },
+    {
+        "iboot_version": "iBoot-1072.49~2",
+        "ios_version": "4.3 beta 3",
+        "build_number": "8F5166b"
+    },
+    {
+        "iboot_version": "iBoot-1072.58~4",
+        "ios_version": "4.3 GM",
+        "build_number": "8F190"
+    },
+    {
+        "iboot_version": "iBoot-1072.58~4",
+        "ios_version": "4.3",
+        "build_number": "8F190"
+    },
+    {
+        "iboot_version": "iBoot-1072.59~2",
+        "ios_version": "4.3",
+        "build_number": "8F191"
+    },
+    {
+        "iboot_version": "iBoot-1072.59~2",
+        "ios_version": "4.3.1",
+        "build_number": "8G4"
+    },
+    {
+        "iboot_version": "iBoot-1072.61~2",
+        "ios_version": "4.3.2",
+        "build_number": "8H7 & 8H8"
+    },
+    {
+        "iboot_version": "iBoot-1072.61~2",
+        "ios_version": "4.3.3",
+        "build_number": "8J2 & 8J3"
+    },
+    {
+        "iboot_version": "iBoot-1072.61~6",
+        "ios_version": "4.3.4",
+        "build_number": "8K2"
+    },
+    {
+        "iboot_version": "iBoot-1072.61~6",
+        "ios_version": "4.3.5",
+        "build_number": "8L1"
+    },
+    {
+        "iboot_version": "iBoot-1186",
+        "ios_version": "5.?",
+        "build_number": "?"
+    },
+    {
+        "iboot_version": "iBoot-1219.35.80~1",
+        "ios_version": "5.0 beta",
+        "build_number": "9A5220p"
+    },
+    {
+        "iboot_version": "iBoot-1219.40.25~4",
+        "ios_version": "5.0 beta 2",
+        "build_number": "9A5248d"
+    },
+    {
+        "iboot_version": "iBoot-1219.41.11~1",
+        "ios_version": "5.0 beta 3",
+        "build_number": "9A5259f"
+    },
+    {
+        "iboot_version": "iBoot-1219.42.8~1",
+        "ios_version": "5.0 beta 4",
+        "build_number": "9A5274d"
+    },
+    {
+        "iboot_version": "iBoot-1219.42.72",
+        "ios_version": "5.0",
+        "build_number": "?"
+    },
+    {
+        "iboot_version": "iBoot-1219.43.9~3",
+        "ios_version": "5.0 beta 5",
+        "build_number": "9A5288d"
+    },
+    {
+        "iboot_version": "iBoot-1219.43.18~3",
+        "ios_version": "5.0 beta 6",
+        "build_number": "9A5302b"
+    },
+    {
+        "iboot_version": "iBoot-1219.43.27~1",
+        "ios_version": "5.0 beta 7",
+        "build_number": "9A5313e"
+    },
+    {
+        "iboot_version": "iBoot-1219.43.32~15",
+        "ios_version": "5.0 GM",
+        "build_number": "9A332"
+    },
+    {
+        "iboot_version": "iBoot-1219.43.32~15",
+        "ios_version": "5.0 GM",
+        "build_number": "9A334"
+    },
+    {
+        "iboot_version": "iBoot-1219.43.32~15",
+        "ios_version": "5.0",
+        "build_number": "9A334"
+    },
+    {
+        "iboot_version": "iBoot-1219.43.32~27",
+        "ios_version": "5.0.1 beta",
+        "build_number": "9A402"
+    },
+    {
+        "iboot_version": "iBoot-1219.43.32~29",
+        "ios_version": "5.0.1 beta 2",
+        "build_number": "9A404"
+    },
+    {
+        "iboot_version": "iBoot-1219.43.32~29",
+        "ios_version": "5.0.1",
+        "build_number": "9A405 & 9A406"
+    },
+    {
+        "iboot_version": "iBoot-1219.43.84",
+        "ios_version": "5.?",
+        "build_number": "?"
+    },
+    {
+        "iboot_version": "iBoot-1219.61.19~6",
+        "ios_version": "5.1 beta",
+        "build_number": "9B5117b"
+    },
+    {
+        "iboot_version": "iBoot-1219.62.1~2",
+        "ios_version": "5.1 beta 2",
+        "build_number": "9B5127c"
+    },
+    {
+        "iboot_version": "iBoot-1219.62.8~5",
+        "ios_version": "5.1 beta 3",
+        "build_number": "9B5141a"
+    },
+    {
+        "iboot_version": "iBoot-1219.62.15~2",
+        "ios_version": "5.1",
+        "build_number": "9B169"
+    },
+    {
+        "iboot_version": "iBoot-1219.62.15~2",
+        "ios_version": "5.1",
+        "build_number": "9B172"
+    },
+    {
+        "iboot_version": "iBoot-1219.62.15~2",
+        "ios_version": "5.1",
+        "build_number": "9B174"
+    },
+    {
+        "iboot_version": "iBoot-1219.62.15~2",
+        "ios_version": "5.1",
+        "build_number": "9B176"
+    },
+    {
+        "iboot_version": "iBoot-1219.62.15~2",
+        "ios_version": "5.1",
+        "build_number": "9B179"
+    },
+    {
+        "iboot_version": "iBoot-1219.62.15~2",
+        "ios_version": "5.1.1",
+        "build_number": "9B206"
+    },
+    {
+        "iboot_version": "iBoot-1219.62.83~1iBoot-65535.255.255",
+        "ios_version": "5.1 factory",
+        "build_number": "9B3176n"
+    },
+    {
+        "iboot_version": "iBoot-1470",
+        "ios_version": "6.0 factory",
+        "build_number": "10A219"
+    },
+    {
+        "iboot_version": "iBoot-1489",
+        "ios_version": "6.0",
+        "build_number": "10A234"
+    },
+    {
+        "iboot_version": "iBoot-1537.1.60~15",
+        "ios_version": "6.0 beta",
+        "build_number": "10A5316k & 10A316"
+    },
+    {
+        "iboot_version": "iBoot-1537.2.11~5",
+        "ios_version": "6.0 beta 2",
+        "build_number": "10A5338d"
+    },
+    {
+        "iboot_version": "iBoot-1537.2.75",
+        "ios_version": "6.0 factory",
+        "build_number": "10A23110z"
+    },
+    {
+        "iboot_version": "iBoot-1537.2.81~1",
+        "ios_version": "6.0 beta 3",
+        "build_number": "10A5355d"
+    },
+    {
+        "iboot_version": "iBoot-1537.2.41~2",
+        "ios_version": "6.0 beta 4",
+        "build_number": "10A5376e"
+    },
+    {
+        "iboot_version": "iBoot-1537.4.18~2",
+        "ios_version": "6.0",
+        "build_number": "10A402"
+    },
+    {
+        "iboot_version": "iBoot-1537.4.18~2",
+        "ios_version": "6.0 GM",
+        "build_number": "10A403"
+    },
+    {
+        "iboot_version": "iBoot-1537.4.18~2",
+        "ios_version": "6.0",
+        "build_number": "10A403"
+    },
+    {
+        "iboot_version": "iBoot-1537.4.19~1",
+        "ios_version": "6.0",
+        "build_number": "10A405 & 10A406"
+    },
+    {
+        "iboot_version": "iBoot-1537.4.20~1",
+        "ios_version": "6.0",
+        "build_number": "10A407"
+    },
+    {
+        "iboot_version": "iBoot-1537.4.21~3",
+        "ios_version": "6.0.1",
+        "build_number": "10A523 & 10A525"
+    },
+    {
+        "iboot_version": "iBoot-1537.4.21~2",
+        "ios_version": "6.0.1",
+        "build_number": "10A8426"
+    },
+    {
+        "iboot_version": "iBoot-1537.4.21~2",
+        "ios_version": "6.0.2",
+        "build_number": "10A8500"
+    },
+    {
+        "iboot_version": "iBoot-1537.4.21~3",
+        "ios_version": "6.0.2",
+        "build_number": "10A550 & 10A551"
+    },
+    {
+        "iboot_version": "iBoot-1537.9.40~3",
+        "ios_version": "6.1 beta",
+        "build_number": "10B5095f"
+    },
+    {
+        "iboot_version": "iBoot-1537.9.46~8",
+        "ios_version": "6.1 beta 2",
+        "build_number": "10B5105c"
+    },
+    {
+        "iboot_version": "iBoot-1537.9.50~2",
+        "ios_version": "6.1 beta 3",
+        "build_number": "10B5117b"
+    },
+    {
+        "iboot_version": "iBoot-1537.9.54~4",
+        "ios_version": "6.1 beta 4",
+        "build_number": "10B5126b"
+    },
+    {
+        "iboot_version": "iBoot-1537.9.55~4",
+        "ios_version": "6.1",
+        "build_number": "10B137"
+    },
+    {
+        "iboot_version": "iBoot-1537.9.55~4",
+        "ios_version": "6.1 beta 5",
+        "build_number": "10B141, 10B142, 10B143 & 10B144"
+    },
+    {
+        "iboot_version": "iBoot-1537.9.55~4",
+        "ios_version": "6.1",
+        "build_number": "10B141, 10B142, 10B143 & 10B144"
+    },
+    {
+        "iboot_version": "iBoot-1537.9.55~4",
+        "ios_version": "6.1.1 beta",
+        "build_number": "10B311"
+    },
+    {
+        "iboot_version": "iBoot-1537.9.55~4",
+        "ios_version": "6.1.1",
+        "build_number": "10B137"
+    },
+    {
+        "iboot_version": "iBoot-1537.9.55~4",
+        "ios_version": "6.1.1",
+        "build_number": "10B141"
+    },
+    {
+        "iboot_version": "iBoot-1537.9.55~4",
+        "ios_version": "6.1.1",
+        "build_number": "10B145"
+    },
+    {
+        "iboot_version": "iBoot-1537.9.55~4",
+        "ios_version": "6.1.2",
+        "build_number": "10B146 & 10B147"
+    },
+    {
+        "iboot_version": "iBoot-1537.9.55~11",
+        "ios_version": "6.1.3 beta 2",
+        "build_number": "10B318"
+    },
+    {
+        "iboot_version": "iBoot-1537.9.55~11",
+        "ios_version": "6.1.3 beta 2",
+        "build_number": "10B318a"
+    },
+    {
+        "iboot_version": "iBoot-1537.9.55~11",
+        "ios_version": "6.1.3",
+        "build_number": "10B327"
+    },
+    {
+        "iboot_version": "iBoot-1537.9.55~11",
+        "ios_version": "6.1.3",
+        "build_number": "10B329"
+    },
+    {
+        "iboot_version": "iBoot-1537.9.55~11",
+        "ios_version": "6.1.4",
+        "build_number": "10B350"
+    },
+    {
+        "iboot_version": "iBoot-1537.9.55~11",
+        "ios_version": "6.1.5",
+        "build_number": "10B400"
+    },
+    {
+        "iboot_version": "iBoot-1537.9.55~11",
+        "ios_version": "6.1.6",
+        "build_number": "10B500"
+    },
+    {
+        "iboot_version": "iBoot-1712.0.73",
+        "ios_version": "7.0 factory",
+        "build_number": "11A21680f"
+    },
+    {
+        "iboot_version": "iBoot-1761",
+        "ios_version": "7.0 factory",
+        "build_number": "11A202"
+    },
+    {
+        "iboot_version": "iBoot-1765.0.81",
+        "ios_version": "7.0",
+        "build_number": "?"
+    },
+    {
+        "iboot_version": "iBoot-1769.0.78",
+        "ios_version": "7.0",
+        "build_number": "?"
+    },
+    {
+        "iboot_version": "iBoot-1940.1.8~44",
+        "ios_version": "7.0 beta",
+        "build_number": "11A4372q"
+    },
+    {
+        "iboot_version": "iBoot-1940.1.20",
+        "ios_version": "7.0 factory",
+        "build_number": "11A93840l"
+    },
+    {
+        "iboot_version": "iBoot-1940.1.25.1.3",
+        "ios_version": "7.0",
+        "build_number": "?"
+    },
+    {
+        "iboot_version": "iBoot-1940.1.35~9",
+        "ios_version": "7.0 beta 2",
+        "build_number": "11A4400f"
+    },
+    {
+        "iboot_version": "iBoot-1940.1.46.1.1~1",
+        "ios_version": "7.0 beta 3",
+        "build_number": "11A4414e"
+    },
+    {
+        "iboot_version": "iBoot-1940.1.66~9",
+        "ios_version": "7.0 beta 4",
+        "build_number": "11A4435d"
+    },
+    {
+        "iboot_version": "iBoot-1940.1.75~3",
+        "ios_version": "7.0 beta 5",
+        "build_number": "11A4449a"
+    },
+    {
+        "iboot_version": "iBoot-1940.1.75~3",
+        "ios_version": "7.0 beta 6",
+        "build_number": "11A4449d"
+    },
+    {
+        "iboot_version": "iBoot-1940.1.75~20",
+        "ios_version": "7.0 GM",
+        "build_number": "11A465"
+    },
+    {
+        "iboot_version": "iBoot-1940.1.75~20",
+        "ios_version": "7.0",
+        "build_number": "11A465 & 11A466"
+    },
+    {
+        "iboot_version": "iBoot-1940.1.75~93",
+        "ios_version": "7.0.1",
+        "build_number": "11A470a"
+    },
+    {
+        "iboot_version": "iBoot-1940.1.75~93",
+        "ios_version": "7.0.2",
+        "build_number": "11A501"
+    },
+    {
+        "iboot_version": "iBoot-1940.3.5~1",
+        "ios_version": "7.0.3",
+        "build_number": "11B508"
+    },
+    {
+        "iboot_version": "iBoot-1940.3.5~1",
+        "ios_version": "7.0.3",
+        "build_number": "11B511"
+    },
+    {
+        "iboot_version": "iBoot-1940.3.5~1",
+        "ios_version": "7.0.4",
+        "build_number": "11B553"
+    },
+    {
+        "iboot_version": "iBoot-1940.3.5~1",
+        "ios_version": "7.0.4",
+        "build_number": "11B554a"
+    },
+    {
+        "iboot_version": "iBoot-1940.3.5~1",
+        "ios_version": "7.0.5",
+        "build_number": "11B601"
+    },
+    {
+        "iboot_version": "iBoot-1940.3.5~1",
+        "ios_version": "7.0.6",
+        "build_number": "11B651"
+    },
+    {
+        "iboot_version": "iBoot-1940.10.51~3",
+        "ios_version": "7.1 beta",
+        "build_number": "11D5099e"
+    },
+    {
+        "iboot_version": "iBoot-1940.10.57~8",
+        "ios_version": "7.1 beta 2",
+        "build_number": "11D5115d"
+    },
+    {
+        "iboot_version": "iBoot-1940.10.58~11",
+        "ios_version": "7.1 beta 3",
+        "build_number": "11D5127c"
+    },
+    {
+        "iboot_version": "iBoot-1940.10.58~32",
+        "ios_version": "7.1 beta 4",
+        "build_number": "11D5134c"
+    },
+    {
+        "iboot_version": "iBoot-1940.10.58~70",
+        "ios_version": "7.1 beta 5",
+        "build_number": "11D5145e"
+    },
+    {
+        "iboot_version": "iBoot-1940.10.58~115",
+        "ios_version": "7.1",
+        "build_number": "11D167 & 11D169"
+    },
+    {
+        "iboot_version": "iBoot-1940.10.58~122",
+        "ios_version": "7.1.1",
+        "build_number": "11D201"
+    },
+    {
+        "iboot_version": "iBoot-1940.10.58~132",
+        "ios_version": "7.1.2",
+        "build_number": "11D257"
+    },
+    {
+        "iboot_version": "iBoot-2139.0.0.2.2",
+        "ios_version": "8.0",
+        "build_number": "?"
+    },
+    {
+        "iboot_version": "iBoot-2261.1.6.0.1~45",
+        "ios_version": "8.0 beta",
+        "build_number": "12A4265u"
+    },
+    {
+        "iboot_version": "iBoot-2261.1.31~21",
+        "ios_version": "8.0 beta 2",
+        "build_number": "12A4297e"
+    },
+    {
+        "iboot_version": "iBoot-2261.1.46~31",
+        "ios_version": "8.0 beta 3",
+        "build_number": "12A4318c"
+    },
+    {
+        "iboot_version": "iBoot-2261.1.57~43",
+        "ios_version": "8.0 beta 4",
+        "build_number": "12A4331d"
+    },
+    {
+        "iboot_version": "iBoot-2261.1.64~28",
+        "ios_version": "8.0 beta 5",
+        "build_number": "12A4345d"
+    },
+    {
+        "iboot_version": "iBoot-2261.1.67~8",
+        "ios_version": "8.0 GM",
+        "build_number": "12A365"
+    },
+    {
+        "iboot_version": "iBoot-2261.1.67~8",
+        "ios_version": "8.0",
+        "build_number": "12A365 & 12A366"
+    },
+    {
+        "iboot_version": "iBoot-2261.1.68~1",
+        "ios_version": "8.0.1",
+        "build_number": "12A402"
+    },
+    {
+        "iboot_version": "iBoot-2261.1.68~1",
+        "ios_version": "8.0.2",
+        "build_number": "12A405"
+    },
+    {
+        "iboot_version": "iBoot-2261.3.31~3",
+        "ios_version": "8.1 beta",
+        "build_number": "12B401"
+    },
+    {
+        "iboot_version": "iBoot-2261.3.31~9",
+        "ios_version": "8.1 beta 2",
+        "build_number": "12B407"
+    },
+    {
+        "iboot_version": "iBoot-2261.3.32~2",
+        "ios_version": "8.1",
+        "build_number": "12B410 & 12B411"
+    },
+    {
+        "iboot_version": "iBoot-2261.3.33~13",
+        "ios_version": "8.1.1 beta",
+        "build_number": "12B432"
+    },
+    {
+        "iboot_version": "iBoot-2261.3.33~14",
+        "ios_version": "8.1.1",
+        "build_number": "12B435 & 12B436"
+    },
+    {
+        "iboot_version": "iBoot-2261.3.33~14",
+        "ios_version": "8.1.2",
+        "build_number": "12B440"
+    },
+    {
+        "iboot_version": "iBoot-2261.3.33~39",
+        "ios_version": "8.1.3",
+        "build_number": "12B446"
+    },
+    {
+        "iboot_version": "iBoot-2261.5.34~3",
+        "ios_version": "8.2 beta",
+        "build_number": "12D436"
+    },
+    {
+        "iboot_version": "iBoot-2261.5.41~10",
+        "ios_version": "8.2 beta 2",
+        "build_number": "12D445d"
+    },
+    {
+        "iboot_version": "iBoot-2261.5.47~1",
+        "ios_version": "8.2 beta 3",
+        "build_number": "12D5452a"
+    },
+    {
+        "iboot_version": "iBoot-2261.5.54~3",
+        "ios_version": "8.2 beta 4",
+        "build_number": "12D5461b"
+    },
+    {
+        "iboot_version": "iBoot-2261.5.58~25",
+        "ios_version": "8.2 beta 5",
+        "build_number": "12D5480a"
+    },
+    {
+        "iboot_version": "iBoot-2261.5.64~15",
+        "ios_version": "8.2",
+        "build_number": "12D508"
+    },
+    {
+        "iboot_version": "iBoot-2377.10.54.1.7~2",
+        "ios_version": "8.3 factory",
+        "build_number": "12E21251a"
+    },
+    {
+        "iboot_version": "iBoot-2261.20.16~6",
+        "ios_version": "8.3 beta",
+        "build_number": "12F5027d"
+    },
+    {
+        "iboot_version": "iBoot-2261.20.18~14",
+        "ios_version": "8.3 beta 2",
+        "build_number": "12F5037c"
+    },
+    {
+        "iboot_version": "iBoot-2261.20.19~16",
+        "ios_version": "8.3 beta 3",
+        "build_number": "12F5047f"
+    },
+    {
+        "iboot_version": "iBoot-2261.20.20~9",
+        "ios_version": "8.3 beta 4",
+        "build_number": "12F61"
+    },
+    {
+        "iboot_version": "iBoot-2261.20.20~14",
+        "ios_version": "8.3",
+        "build_number": "12F69"
+    },
+    {
+        "iboot_version": "iBoot-2261.30.33~16",
+        "ios_version": "8.4 beta",
+        "build_number": "12H4074d"
+    },
+    {
+        "iboot_version": "iBoot-2261.30.34~8",
+        "ios_version": "8.4 beta 2",
+        "build_number": "12H4086d"
+    },
+    {
+        "iboot_version": "iBoot-2261.30.35~21",
+        "ios_version": "8.4 beta 3",
+        "build_number": "12H4098c"
+    },
+    {
+        "iboot_version": "iBoot-2261.30.37~17",
+        "ios_version": "8.4 beta 4",
+        "build_number": "12H4125a"
+    },
+    {
+        "iboot_version": "iBoot-2261.30.37~34",
+        "ios_version": "8.4",
+        "build_number": "12H143"
+    },
+    {
+        "iboot_version": "iBoot-2261.30.37~39",
+        "ios_version": "8.4.1 beta",
+        "build_number": "12H304"
+    },
+    {
+        "iboot_version": "iBoot-2261.30.37~55",
+        "ios_version": "8.4.1 beta 2",
+        "build_number": "12H318"
+    },
+    {
+        "iboot_version": "iBoot-2261.30.37~58",
+        "ios_version": "8.4.1",
+        "build_number": "12H321"
+    },
+    {
+        "iboot_version": "iBoot-2796.0.0.1.10",
+        "ios_version": "9.0",
+        "build_number": "?"
+    },
+    {
+        "iboot_version": "iBoot-2817.0.0.1.2~2",
+        "ios_version": "9.0 beta",
+        "build_number": "13A4254v"
+    },
+    {
+        "iboot_version": "iBoot-2817.1.41.1.1~1",
+        "ios_version": "9.0 beta 2",
+        "build_number": "13A4280e"
+    },
+    {
+        "iboot_version": "iBoot-2817.1.55~10",
+        "ios_version": "9.0 beta 3",
+        "build_number": "13A4293g"
+    },
+    {
+        "iboot_version": "iBoot-2817.1.73~9",
+        "ios_version": "9.0 beta 4",
+        "build_number": "13A4305g"
+    },
+    {
+        "iboot_version": "iBoot-2817.1.89~3",
+        "ios_version": "9.0 beta 5",
+        "build_number": "13A4325c"
+    },
+    {
+        "iboot_version": "iBoot-2817.1.93~1",
+        "ios_version": "9.0 GM",
+        "build_number": "13A340"
+    },
+    {
+        "iboot_version": "iBoot-2817.1.93~1",
+        "ios_version": "9.0",
+        "build_number": "13A340, 13A342, 13A343 & 13A344"
+    },
+    {
+        "iboot_version": "iBoot-2817.1.94~1",
+        "ios_version": "9.0.1",
+        "build_number": "13A404"
+    },
+    {
+        "iboot_version": "iBoot-2817.1.94~1",
+        "ios_version": "9.0.1",
+        "build_number": "13A405"
+    },
+    {
+        "iboot_version": "iBoot-2817.1.94~1",
+        "ios_version": "9.0.2",
+        "build_number": "13A452"
+    },
+    {
+        "iboot_version": "iBoot-2817.10.26~8",
+        "ios_version": "9.1 beta",
+        "build_number": "13B5110e"
+    },
+    {
+        "iboot_version": "iBoot-2817.10.29~16",
+        "ios_version": "9.1 beta 2",
+        "build_number": "13B5119e"
+    },
+    {
+        "iboot_version": "iBoot-2817.10.34~1",
+        "ios_version": "9.1 beta 3",
+        "build_number": "13B5130b"
+    },
+    {
+        "iboot_version": "iBoot-2817.10.34~7",
+        "ios_version": "9.1 beta 4",
+        "build_number": "13B136"
+    },
+    {
+        "iboot_version": "iBoot-2817.10.34~7",
+        "ios_version": "9.1 beta 5",
+        "build_number": "13B137 & 13B139"
+    },
+    {
+        "iboot_version": "iBoot-2817.10.34~7",
+        "ios_version": "9.1",
+        "build_number": "13B143"
+    },
+    {
+        "iboot_version": "iBoot-2817.10.35~1",
+        "ios_version": "9.1",
+        "build_number": "13B144"
+    },
+    {
+        "iboot_version": "iBoot-2817.20.21~5",
+        "ios_version": "9.2 beta",
+        "build_number": "13C5055d"
+    },
+    {
+        "iboot_version": "iBoot-2817.20.24~4",
+        "ios_version": "9.2 beta 2",
+        "build_number": "13C5060d"
+    },
+    {
+        "iboot_version": "iBoot-2817.20.26~3",
+        "ios_version": "9.2 beta 3",
+        "build_number": "13C71"
+    },
+    {
+        "iboot_version": "iBoot-2817.20.26~3",
+        "ios_version": "9.2 beta 4",
+        "build_number": "13C75"
+    },
+    {
+        "iboot_version": "iBoot-2817.20.26~3",
+        "ios_version": "9.2",
+        "build_number": "13C75"
+    },
+    {
+        "iboot_version": "iBoot-2817.20.26~3",
+        "ios_version": "9.2.1 beta",
+        "build_number": "13D11"
+    },
+    {
+        "iboot_version": "iBoot-2817.20.26~3",
+        "ios_version": "9.2.1 beta 2",
+        "build_number": "13D14"
+    },
+    {
+        "iboot_version": "iBoot-2817.20.26~3",
+        "ios_version": "9.2.1",
+        "build_number": "13D15 & 13D20"
+    },
+    {
+        "iboot_version": "iBoot-2817.40.91~21",
+        "ios_version": "9.3 beta",
+        "build_number": "13E5181d"
+    },
+    {
+        "iboot_version": "iBoot-2817.40.91~21",
+        "ios_version": "9.3 beta 1.1",
+        "build_number": "13E5181f"
+    },
+    {
+        "iboot_version": "iBoot-2817.40.97~26",
+        "ios_version": "9.3 beta 2",
+        "build_number": "13E5191d"
+    },
+    {
+        "iboot_version": "iBoot-2817.40.102~26",
+        "ios_version": "9.3 beta 3",
+        "build_number": "13E5200d"
+    },
+    {
+        "iboot_version": "iBoot-2817.40.104~56",
+        "ios_version": "9.3 beta 4",
+        "build_number": "13E5214d"
+    },
+    {
+        "iboot_version": "iBoot-2817.40.106~16",
+        "ios_version": "9.3 beta 5",
+        "build_number": "13E5225a"
+    },
+    {
+        "iboot_version": "iBoot-2817.40.106~16",
+        "ios_version": "9.3 beta 6",
+        "build_number": "13E5231a"
+    },
+    {
+        "iboot_version": "iBoot-2817.40.106~16",
+        "ios_version": "9.3 beta 7",
+        "build_number": "13E5233a"
+    },
+    {
+        "iboot_version": "iBoot-2817.40.106~16",
+        "ios_version": "9.3 beta 7",
+        "build_number": "13E5234a"
+    },
+    {
+        "iboot_version": "iBoot-2817.40.106~2",
+        "ios_version": "9.3",
+        "build_number": "13E233, 13E234, 13E236 & 13E237"
+    },
+    {
+        "iboot_version": "iBoot-2817.40.106~2",
+        "ios_version": "9.3.1",
+        "build_number": "13E238"
+    },
+    {
+        "iboot_version": "iBoot-2817.50.1~16",
+        "ios_version": "9.3.2 beta",
+        "build_number": "13F51a"
+    },
+    {
+        "iboot_version": "iBoot-2817.50.2~2",
+        "ios_version": "9.3.2 beta 2",
+        "build_number": "13F61"
+    },
+    {
+        "iboot_version": "iBoot-2817.50.2~2",
+        "ios_version": "9.3.2 beta 3",
+        "build_number": "13F65"
+    },
+    {
+        "iboot_version": "iBoot-2817.50.3~1",
+        "ios_version": "9.3.2 beta 4",
+        "build_number": "13F68"
+    },
+    {
+        "iboot_version": "iBoot-2817.50.3~1",
+        "ios_version": "9.3.2",
+        "build_number": "13F69 & 13F72"
+    },
+    {
+        "iboot_version": "iBoot-2817.50.3~1",
+        "ios_version": "9.3.3 beta",
+        "build_number": "13G12"
+    },
+    {
+        "iboot_version": "iBoot-2817.60.1~1",
+        "ios_version": "9.3.3 beta 2",
+        "build_number": "13G21"
+    },
+    {
+        "iboot_version": "iBoot-2817.60.2~2",
+        "ios_version": "9.3.3 beta 3",
+        "build_number": "13G29"
+    },
+    {
+        "iboot_version": "iBoot-2817.60.2~2",
+        "ios_version": "9.3.3 beta 4",
+        "build_number": "13G33"
+    },
+    {
+        "iboot_version": "iBoot-2817.60.2~2",
+        "ios_version": "9.3.3 beta 5",
+        "build_number": "13G34"
+    },
+    {
+        "iboot_version": "iBoot-2817.60.2~2",
+        "ios_version": "9.3.3",
+        "build_number": "13G34"
+    },
+    {
+        "iboot_version": "iBoot-2817.60.2~2",
+        "ios_version": "9.3.4",
+        "build_number": "13G35"
+    },
+    {
+        "iboot_version": "iBoot-2817.60.2~2",
+        "ios_version": "9.3.5",
+        "build_number": "13G36"
+    },
+    {
+        "iboot_version": "iBoot-2817.60.2~2",
+        "ios_version": "9.3.6",
+        "build_number": "13G37"
+    },
+    {
+        "iboot_version": "iBoot-3319.0.0.1.9",
+        "ios_version": "10.0",
+        "build_number": "?"
+    },
+    {
+        "iboot_version": "iBoot-3393~52",
+        "ios_version": "10.0 beta",
+        "build_number": "14A5261v"
+    },
+    {
+        "iboot_version": "iBoot-3406.1.46~11",
+        "ios_version": "10.0 beta 2",
+        "build_number": "14A5297c"
+    },
+    {
+        "iboot_version": "iBoot-3406.1.59~66",
+        "ios_version": "10.0 beta 3",
+        "build_number": "14A5309d"
+    },
+    {
+        "iboot_version": "iBoot-3406.1.68~82",
+        "ios_version": "10.0 beta 4",
+        "build_number": "14A5322e"
+    },
+    {
+        "iboot_version": "iBoot-3406.1.77~16",
+        "ios_version": "10.0 beta 5",
+        "build_number": "14A5335b"
+    },
+    {
+        "iboot_version": "iBoot-3406.1.77~16",
+        "ios_version": "10.0 beta 6",
+        "build_number": "14A5341a"
+    },
+    {
+        "iboot_version": "iBoot-3406.1.77~16",
+        "ios_version": "10.0 beta 7",
+        "build_number": "14A5345a"
+    },
+    {
+        "iboot_version": "iBoot-3406.1.77~16",
+        "ios_version": "10.0 beta 8",
+        "build_number": "14A5346a"
+    },
+    {
+        "iboot_version": "iBoot-3406.1.79~1",
+        "ios_version": "10.0.1 GM",
+        "build_number": "14A403"
+    },
+    {
+        "iboot_version": "iBoot-3406.1.79~1",
+        "ios_version": "10.0.1",
+        "build_number": "14A403"
+    },
+    {
+        "iboot_version": "iBoot-3406.1.79~1",
+        "ios_version": "10.0.2",
+        "build_number": "14A456"
+    },
+    {
+        "iboot_version": "iBoot-3406.1.79~1",
+        "ios_version": "10.0.3",
+        "build_number": "14A551"
+    },
+    {
+        "iboot_version": "iBoot-3406.20.16~118",
+        "ios_version": "10.1 beta",
+        "build_number": "14B55c"
+    },
+    {
+        "iboot_version": "iBoot-3406.20.16~161",
+        "ios_version": "10.1 beta 2",
+        "build_number": "14B67"
+    },
+    {
+        "iboot_version": "iBoot-3406.20.16~161",
+        "ios_version": "10.1 beta 3",
+        "build_number": "14B71"
+    },
+    {
+        "iboot_version": "iBoot-3406.20.16~161",
+        "ios_version": "10.1 beta 4",
+        "build_number": "14B72"
+    },
+    {
+        "iboot_version": "iBoot-3406.20.16~161",
+        "ios_version": "10.1 beta 4",
+        "build_number": "14B72b"
+    },
+    {
+        "iboot_version": "iBoot-3406.20.16~161",
+        "ios_version": "10.1 beta 5",
+        "build_number": "14B72c"
+    },
+    {
+        "iboot_version": "iBoot-3406.20.16~161",
+        "ios_version": "10.1",
+        "build_number": "14B72 & 14B72c"
+    },
+    {
+        "iboot_version": "iBoot-3406.20.16~161",
+        "ios_version": "10.1.1",
+        "build_number": "14B100 & 14B150"
+    },
+    {
+        "iboot_version": "iBoot-3406.30.8~10",
+        "ios_version": "10.2 beta",
+        "build_number": "14C5062e"
+    },
+    {
+        "iboot_version": "iBoot-3406.30.8~373",
+        "ios_version": "10.2 beta 2",
+        "build_number": "14C5069c"
+    },
+    {
+        "iboot_version": "iBoot-3406.30.8~503",
+        "ios_version": "10.2 beta 3",
+        "build_number": "14C5077b"
+    },
+    {
+        "iboot_version": "iBoot-3406.30.8~497",
+        "ios_version": "10.2 beta 4",
+        "build_number": "14C82"
+    },
+    {
+        "iboot_version": "iBoot-3406.30.8~497",
+        "ios_version": "10.2 beta 5",
+        "build_number": "14C89"
+    },
+    {
+        "iboot_version": "iBoot-3406.30.8~497",
+        "ios_version": "10.2 beta 6",
+        "build_number": "14C90"
+    },
+    {
+        "iboot_version": "iBoot-3406.30.8~497",
+        "ios_version": "10.2 beta 6",
+        "build_number": "14C91"
+    },
+    {
+        "iboot_version": "iBoot-3406.30.8~497",
+        "ios_version": "10.2 beta 7",
+        "build_number": "14C92"
+    },
+    {
+        "iboot_version": "iBoot-3406.30.8~497",
+        "ios_version": "10.2",
+        "build_number": "14C92"
+    },
+    {
+        "iboot_version": "iBoot-3406.30.8~497",
+        "ios_version": "10.2.1 beta",
+        "build_number": "14D10"
+    },
+    {
+        "iboot_version": "iBoot-3406.42.1~1",
+        "ios_version": "10.2.1 beta 2",
+        "build_number": "14D15"
+    },
+    {
+        "iboot_version": "iBoot-3406.42.5~1",
+        "ios_version": "10.2.1 beta 3",
+        "build_number": "14D23"
+    },
+    {
+        "iboot_version": "iBoot-3406.42.5~1",
+        "ios_version": "10.2.1 beta 4",
+        "build_number": "14D27"
+    },
+    {
+        "iboot_version": "iBoot-3406.42.5~1",
+        "ios_version": "10.2.1",
+        "build_number": "14D27"
+    },
+    {
+        "iboot_version": "iBoot-3406.50.215",
+        "ios_version": "10.3",
+        "build_number": "?"
+    },
+    {
+        "iboot_version": "iBoot-3406.50.223~16",
+        "ios_version": "10.3 beta",
+        "build_number": "14E5230e"
+    },
+    {
+        "iboot_version": "iBoot-3406.50.229~9",
+        "ios_version": "10.3 beta 2",
+        "build_number": "14E5239e"
+    },
+    {
+        "iboot_version": "iBoot-3406.50.236~77",
+        "ios_version": "10.3 beta 3",
+        "build_number": "14E5249d"
+    },
+    {
+        "iboot_version": "iBoot-3406.50.243~9",
+        "ios_version": "10.3 beta 4",
+        "build_number": "14E5260b"
+    },
+    {
+        "iboot_version": "iBoot-3406.50.244~4",
+        "ios_version": "10.3 beta 5",
+        "build_number": "14E5269a"
+    },
+    {
+        "iboot_version": "iBoot-3406.50.244~4",
+        "ios_version": "10.3 beta 6",
+        "build_number": "14E5273a"
+    },
+    {
+        "iboot_version": "iBoot-3406.50.244~4",
+        "ios_version": "10.3 beta 7",
+        "build_number": "14E5277a"
+    },
+    {
+        "iboot_version": "iBoot-3406.50.244~1",
+        "ios_version": "10.3",
+        "build_number": "14E277"
+    },
+    {
+        "iboot_version": "iBoot-3406.50.244~1",
+        "ios_version": "10.3.1",
+        "build_number": "14E304"
+    },
+    {
+        "iboot_version": "iBoot-3406.60.7~9",
+        "ios_version": "10.3.2 beta",
+        "build_number": "14F5065b"
+    },
+    {
+        "iboot_version": "iBoot-3406.60.10~10",
+        "ios_version": "10.3.2 beta 2",
+        "build_number": "14F5075a"
+    },
+    {
+        "iboot_version": "iBoot-3406.60.10~25",
+        "ios_version": "10.3.2 beta 3",
+        "build_number": "14F5080a"
+    },
+    {
+        "iboot_version": "iBoot-3406.60.10~40",
+        "ios_version": "10.3.2 beta 4",
+        "build_number": "14F5086a"
+    },
+    {
+        "iboot_version": "iBoot-3406.60.10~40",
+        "ios_version": "10.3.2 beta 5",
+        "build_number": "14F5089a"
+    },
+    {
+        "iboot_version": "iBoot-3406.60.10~39",
+        "ios_version": "10.3.2",
+        "build_number": "14F89, 14F90 & 14F91"
+    },
+    {
+        "iboot_version": "iBoot-3406.60.10~38",
+        "ios_version": "10.3.2",
+        "build_number": "14F8089"
+    },
+    {
+        "iboot_version": "iBoot-3406.60.10~64",
+        "ios_version": "10.3.3 beta",
+        "build_number": "14G5028a"
+    },
+    {
+        "iboot_version": "iBoot-3406.60.10~64",
+        "ios_version": "10.3.3 beta 2",
+        "build_number": "14G5037b"
+    },
+    {
+        "iboot_version": "iBoot-3406.60.10~74",
+        "ios_version": "10.3.3 beta 3",
+        "build_number": "14G5047a"
+    },
+    {
+        "iboot_version": "iBoot-3406.60.10~74",
+        "ios_version": "10.3.3 beta 4",
+        "build_number": "14G5053a"
+    },
+    {
+        "iboot_version": "iBoot-3406.60.10~74",
+        "ios_version": "10.3.3 beta 5",
+        "build_number": "14G5057a"
+    },
+    {
+        "iboot_version": "iBoot-3406.60.10~70",
+        "ios_version": "10.3.3 beta 6",
+        "build_number": "14G57 & 14G58"
+    },
+    {
+        "iboot_version": "iBoot-3406.60.10~70",
+        "ios_version": "10.3.3",
+        "build_number": "14G60"
+    },
+    {
+        "iboot_version": "iBoot-3406.60.10~70",
+        "ios_version": "10.3.4",
+        "build_number": "14G61"
+    },
+    {
+        "iboot_version": "iBoot-3974~299",
+        "ios_version": "11.0 beta",
+        "build_number": "15A5278f"
+    },
+    {
+        "iboot_version": "iBoot-4051~60",
+        "ios_version": "11.0 beta 2",
+        "build_number": "15A5304i & 15A5304h"
+    },
+    {
+        "iboot_version": "iBoot-4055.0.0.1.5",
+        "ios_version": "11.0",
+        "build_number": "15A23061c"
+    },
+    {
+        "iboot_version": "iBoot-4076.1.9~24",
+        "ios_version": "11.0 beta 3",
+        "build_number": "15A5318g"
+    },
+    {
+        "iboot_version": "iBoot-4076.1.22~32",
+        "ios_version": "11.0 beta 4",
+        "build_number": "15A5327g"
+    },
+    {
+        "iboot_version": "iBoot-4076.1.39~22",
+        "ios_version": "11.0 beta 5",
+        "build_number": "15A5341f"
+    },
+    {
+        "iboot_version": "iBoot-4076.1.43~178",
+        "ios_version": "11.0 beta 6",
+        "build_number": "15A5354b"
+    },
+    {
+        "iboot_version": "iBoot-4076.1.44~40",
+        "ios_version": "11.0 beta 7",
+        "build_number": "15A5362a"
+    },
+    {
+        "iboot_version": "iBoot-4076.1.44~40",
+        "ios_version": "11.0 beta 8",
+        "build_number": "15A5368a"
+    },
+    {
+        "iboot_version": "iBoot-4076.1.44~40",
+        "ios_version": "11.0 beta 9",
+        "build_number": "15A5370a"
+    },
+    {
+        "iboot_version": "iBoot-4076.1.44~197",
+        "ios_version": "11.0 beta 10",
+        "build_number": "15A5372a"
+    },
+    {
+        "iboot_version": "iBoot-4076.1.44~40",
+        "ios_version": "11.0 GM",
+        "build_number": "15A372"
+    },
+    {
+        "iboot_version": "iBoot-4076.1.44~40",
+        "ios_version": "11.0",
+        "build_number": "15A372"
+    },
+    {
+        "iboot_version": "iBoot-4076.1.44~197",
+        "ios_version": "11.0.1",
+        "build_number": "15A402 & 15A403"
+    },
+    {
+        "iboot_version": "iBoot-4076.1.44~197",
+        "ios_version": "11.0.2",
+        "build_number": "15A421"
+    },
+    {
+        "iboot_version": "iBoot-4076.1.44~197",
+        "ios_version": "11.0.3",
+        "build_number": "15A432"
+    },
+    {
+        "iboot_version": "iBoot-4076.20.45~8",
+        "ios_version": "11.1 beta",
+        "build_number": "15B5066f"
+    },
+    {
+        "iboot_version": "iBoot-4076.20.47~5",
+        "ios_version": "11.1 beta 2",
+        "build_number": "15B5078e"
+    },
+    {
+        "iboot_version": "iBoot-4076.20.48~5",
+        "ios_version": "11.1 beta 3",
+        "build_number": "15B5086a"
+    },
+    {
+        "iboot_version": "iBoot-4076.20.48~1",
+        "ios_version": "11.1 beta 4",
+        "build_number": "15B92"
+    },
+    {
+        "iboot_version": "iBoot-4076.20.48~1",
+        "ios_version": "11.1 beta 5",
+        "build_number": "15B93"
+    },
+    {
+        "iboot_version": "iBoot-4076.20.48~1",
+        "ios_version": "11.1",
+        "build_number": "15B93 & 15B101"
+    },
+    {
+        "iboot_version": "iBoot-4076.20.48~1",
+        "ios_version": "11.1.1",
+        "build_number": "15B150"
+    },
+    {
+        "iboot_version": "iBoot-4076.20.48~1",
+        "ios_version": "11.1.2",
+        "build_number": "15B202"
+    },
+    {
+        "iboot_version": "iBoot-4076.30.40~29",
+        "ios_version": "11.2 beta",
+        "build_number": "15C5092b"
+    },
+    {
+        "iboot_version": "iBoot-4076.30.43~19",
+        "ios_version": "11.2 beta 2",
+        "build_number": "15C5097d"
+    },
+    {
+        "iboot_version": "iBoot-4076.30.43~80",
+        "ios_version": "11.2 beta 3",
+        "build_number": "15C5107a"
+    },
+    {
+        "iboot_version": "iBoot-4076.30.43~80",
+        "ios_version": "11.2 beta 4",
+        "build_number": "15C5110b"
+    },
+    {
+        "iboot_version": "iBoot-4076.30.43~80",
+        "ios_version": "11.2 beta 5",
+        "build_number": "15C5111a"
+    },
+    {
+        "iboot_version": "iBoot-4076.30.43~76",
+        "ios_version": "11.2 beta 6",
+        "build_number": "15C114"
+    },
+    {
+        "iboot_version": "iBoot-4076.30.43~76",
+        "ios_version": "11.2",
+        "build_number": "15C114"
+    },
+    {
+        "iboot_version": "iBoot-4076.30.43~76",
+        "ios_version": "11.2.1",
+        "build_number": "15C153"
+    },
+    {
+        "iboot_version": "iBoot-4076.30.43~76",
+        "ios_version": "11.2.2",
+        "build_number": "15C202"
+    },
+    {
+        "iboot_version": "iBoot-4076.30.43~137",
+        "ios_version": "11.2.5 beta",
+        "build_number": "15D5037e"
+    },
+    {
+        "iboot_version": "iBoot-4076.30.43~137",
+        "ios_version": "11.2.5 beta 2",
+        "build_number": "15D5046b"
+    },
+    {
+        "iboot_version": "iBoot-4076.30.43~137",
+        "ios_version": "11.2.5 beta 3",
+        "build_number": "15D5049a"
+    },
+    {
+        "iboot_version": "iBoot-4076.30.43~137",
+        "ios_version": "11.2.5 beta 4",
+        "build_number": "15D5054a"
+    },
+    {
+        "iboot_version": "iBoot-4076.30.43~137",
+        "ios_version": "11.2.5 beta 5",
+        "build_number": "15D5057a"
+    },
+    {
+        "iboot_version": "iBoot-4076.30.43~137",
+        "ios_version": "11.2.5 beta 6",
+        "build_number": "15D5059a"
+    },
+    {
+        "iboot_version": "iBoot-4076.30.43~140",
+        "ios_version": "11.2.5 beta 7",
+        "build_number": "15D60"
+    },
+    {
+        "iboot_version": "iBoot-4076.30.43~140",
+        "ios_version": "11.2.5",
+        "build_number": "15D60"
+    },
+    {
+        "iboot_version": "iBoot-4076.30.43~140",
+        "ios_version": "11.2.6",
+        "build_number": "15D100"
+    },
+    {
+        "iboot_version": "iBoot-4076.50.114~5",
+        "ios_version": "11.3 beta",
+        "build_number": "15E5167f"
+    },
+    {
+        "iboot_version": "iBoot-4076.50.120.100.1~2",
+        "ios_version": "11.3 beta 2",
+        "build_number": "15E5178f"
+    },
+    {
+        "iboot_version": "iBoot-4076.50.123~69",
+        "ios_version": "11.3 beta 3",
+        "build_number": "15E5189f"
+    },
+    {
+        "iboot_version": "iBoot-4076.50.126~20",
+        "ios_version": "11.3 beta 4",
+        "build_number": "15E5201e"
+    },
+    {
+        "iboot_version": "iBoot-4076.50.126~63",
+        "ios_version": "11.3 beta 5",
+        "build_number": "15E5211a"
+    },
+    {
+        "iboot_version": "iBoot-4076.50.126~80",
+        "ios_version": "11.3 beta 6",
+        "build_number": "15E5216a"
+    },
+    {
+        "iboot_version": "iBoot-4076.50.126~85",
+        "ios_version": "11.3",
+        "build_number": "15E216 & 15E218"
+    },
+    {
+        "iboot_version": "iBoot-4076.50.126~85",
+        "ios_version": "11.3.1",
+        "build_number": "15E302"
+    },
+    {
+        "iboot_version": "iBoot-4076.60.7~268",
+        "ios_version": "11.4 beta",
+        "build_number": "15F5037c"
+    },
+    {
+        "iboot_version": "iBoot-4076.60.7~410",
+        "ios_version": "11.4 beta 2",
+        "build_number": "15F5049c"
+    },
+    {
+        "iboot_version": "iBoot-4076.60.8.0.1~4",
+        "ios_version": "11.4 beta 3",
+        "build_number": "15F5061d"
+    },
+    {
+        "iboot_version": "iBoot-4076.60.8.0.2~1",
+        "ios_version": "11.4 beta 3",
+        "build_number": "15F5061e"
+    },
+    {
+        "iboot_version": "iBoot-4076.60.11~9",
+        "ios_version": "11.4 beta 4",
+        "build_number": "15F5071a"
+    },
+    {
+        "iboot_version": "iBoot-4076.60.11~9",
+        "ios_version": "11.4 beta 5",
+        "build_number": "15F5077a"
+    },
+    {
+        "iboot_version": "iBoot-4076.60.11~9",
+        "ios_version": "11.4 beta 6",
+        "build_number": "15F5079a"
+    },
+    {
+        "iboot_version": "iBoot-4076.60.11~7",
+        "ios_version": "11.4",
+        "build_number": "15F79"
+    },
+    {
+        "iboot_version": "iBoot-4076.70.9~78",
+        "ios_version": "11.4.1 beta",
+        "build_number": "15G5054c"
+    },
+    {
+        "iboot_version": "iBoot-4076.70.14~17",
+        "ios_version": "11.4.1 beta 2",
+        "build_number": "15G5063b"
+    },
+    {
+        "iboot_version": "iBoot-4076.70.15~35",
+        "ios_version": "11.4.1 beta 3",
+        "build_number": "15G5072a"
+    },
+    {
+        "iboot_version": "iBoot-4076.70.15~35",
+        "ios_version": "11.4.1 beta 4",
+        "build_number": "15G5074a"
+    },
+    {
+        "iboot_version": "iBoot-4076.70.15~35",
+        "ios_version": "11.4.1 beta 5",
+        "build_number": "15G5077a"
+    },
+    {
+        "iboot_version": "iBoot-4076.70.15~19",
+        "ios_version": "11.4.1",
+        "build_number": "15G77"
+    },
+    {
+        "iboot_version": "iBoot-4513.200.159.10.1~21",
+        "ios_version": "12.0 beta",
+        "build_number": "16A5288q"
+    },
+    {
+        "iboot_version": "iBoot-4513.200.209~14",
+        "ios_version": "12.0 beta 2",
+        "build_number": "16A5308e"
+    },
+    {
+        "iboot_version": "iBoot-4513.200.230.0.1~10",
+        "ios_version": "12.0 beta 3",
+        "build_number": "16A5318d"
+    },
+    {
+        "iboot_version": "iBoot-4513.200.250~13",
+        "ios_version": "12.0 beta 4",
+        "build_number": "16A5327f"
+    },
+    {
+        "iboot_version": "iBoot-4513.200.278~74",
+        "ios_version": "12.0 beta 5",
+        "build_number": "16A5339e"
+    },
+    {
+        "iboot_version": "iBoot-4513.200.287.0.2~15",
+        "ios_version": "12.0 beta 6",
+        "build_number": "16A5345f"
+    },
+    {
+        "iboot_version": "iBoot-4513.200.293.100.1",
+        "ios_version": "12.0",
+        "build_number": "?"
+    },
+    {
+        "iboot_version": "iBoot-4513.200.294~3",
+        "ios_version": "12.0 beta 7",
+        "build_number": "16A5354b"
+    },
+    {
+        "iboot_version": "iBoot-4513.200.295~3",
+        "ios_version": "12.0 beta 8",
+        "build_number": "16A5357b"
+    },
+    {
+        "iboot_version": "iBoot-4513.200.295.100.1",
+        "ios_version": "12.0 factory",
+        "build_number": "16A13580z & 16A13580x"
+    },
+    {
+        "iboot_version": "iBoot-4513.200.297~3",
+        "ios_version": "12.0 beta 9",
+        "build_number": "16A5362a"
+    },
+    {
+        "iboot_version": "iBoot-4513.200.297~3",
+        "ios_version": "12.0 beta 10",
+        "build_number": "16A5364a"
+    },
+    {
+        "iboot_version": "iBoot-4513.200.297~3",
+        "ios_version": "12.0 beta 11",
+        "build_number": "16A5365b"
+    },
+    {
+        "iboot_version": "iBoot-4513.200.297~3",
+        "ios_version": "12.0 beta 12",
+        "build_number": "16A5366a"
+    },
+    {
+        "iboot_version": "iBoot-4513.200.297~1",
+        "ios_version": "12.0 GM",
+        "build_number": "16A366"
+    },
+    {
+        "iboot_version": "iBoot-4513.200.297~1",
+        "ios_version": "12.0",
+        "build_number": "16A366"
+    },
+    {
+        "iboot_version": "iBoot-4513.200.297~1",
+        "ios_version": "12.0.1",
+        "build_number": "16A404 & 16A405"
+    },
+    {
+        "iboot_version": "iBoot-4513.220.83~22",
+        "ios_version": "12.1 beta",
+        "build_number": "16B5059d"
+    },
+    {
+        "iboot_version": "iBoot-4513.220.91~16",
+        "ios_version": "12.1 beta 2",
+        "build_number": "16B5068i"
+    },
+    {
+        "iboot_version": "iBoot-4513.220.97~21",
+        "ios_version": "12.1 beta 3",
+        "build_number": "16B5077c"
+    },
+    {
+        "iboot_version": "iBoot-4513.220.99~8",
+        "ios_version": "12.1 beta 4",
+        "build_number": "16B5084a"
+    },
+    {
+        "iboot_version": "iBoot-4513.220.100~3",
+        "ios_version": "12.1 beta 5",
+        "build_number": "16B5089b"
+    },
+    {
+        "iboot_version": "iBoot-4513.220.100~1",
+        "ios_version": "12.1",
+        "build_number": "16B92, 16B93"
+    },
+    {
+        "iboot_version": "iBoot-4513.220.101~1",
+        "ios_version": "12.1",
+        "build_number": "16B94"
+    },
+    {
+        "iboot_version": "iBoot-4513.230.5~88",
+        "ios_version": "12.1.1 beta",
+        "build_number": "16C5036c"
+    },
+    {
+        "iboot_version": "iBoot-4513.230.7~9",
+        "ios_version": "12.1.1 beta 2",
+        "build_number": "16C5043b"
+    },
+    {
+        "iboot_version": "iBoot-4513.230.10~6",
+        "ios_version": "12.1.1 beta 3",
+        "build_number": "16C5050a"
+    },
+    {
+        "iboot_version": "iBoot-4513.230.10~5",
+        "ios_version": "12.1.1",
+        "build_number": "16C50"
+    },
+    {
+        "iboot_version": "iBoot-4513.230.10~43",
+        "ios_version": "12.1.2 beta",
+        "build_number": "16D5024a"
+    },
+    {
+        "iboot_version": "iBoot-4513.230.10~5",
+        "ios_version": "12.1.2",
+        "build_number": "16C101 & 16C104"
+    },
+    {
+        "iboot_version": "iBoot-4513.230.10~60",
+        "ios_version": "12.1.3 beta 2",
+        "build_number": "16D5032a"
+    },
+    {
+        "iboot_version": "iBoot-4513.230.10~60",
+        "ios_version": "12.1.3 beta 3",
+        "build_number": "16D5037a"
+    },
+    {
+        "iboot_version": "iBoot-4513.230.10~60",
+        "ios_version": "12.1.3 beta 4",
+        "build_number": "16D5039a"
+    },
+    {
+        "iboot_version": "iBoot-4513.230.10~63",
+        "ios_version": "12.1.3",
+        "build_number": "16D39 & 16D40"
+    },
+    {
+        "iboot_version": "iBoot-4513.230.10~63",
+        "ios_version": "12.1.4",
+        "build_number": "16D57"
+    },
+    {
+        "iboot_version": "iBoot-4513.250.271~158",
+        "ios_version": "12.2 beta",
+        "build_number": "16E5181f"
+    },
+    {
+        "iboot_version": "iBoot-4513.250.278~94",
+        "ios_version": "12.2 beta 2",
+        "build_number": "16E5191d"
+    },
+    {
+        "iboot_version": "iBoot-4513.250.284~8",
+        "ios_version": "12.2 beta 3",
+        "build_number": "16E5201e"
+    },
+    {
+        "iboot_version": "iBoot-4513.250.287~11",
+        "ios_version": "12.2 beta 4",
+        "build_number": "16E5212f"
+    },
+    {
+        "iboot_version": "iBoot-4513.250.288~22",
+        "ios_version": "12.2 beta 5",
+        "build_number": "16E5223a"
+    },
+    {
+        "iboot_version": "iBoot-4513.250.288~22",
+        "ios_version": "12.2 beta 6",
+        "build_number": "16E5227a"
+    },
+    {
+        "iboot_version": "iBoot-4513.250.288~5",
+        "ios_version": "12.2",
+        "build_number": "16E227"
+    },
+    {
+        "iboot_version": "iBoot-4513.260.19~115",
+        "ios_version": "12.3",
+        "build_number": "?"
+    },
+    {
+        "iboot_version": "iBoot-4513.260.69.100.1~1",
+        "ios_version": "12.3 beta",
+        "build_number": "16F5117h"
+    },
+    {
+        "iboot_version": "iBoot-4513.260.78~8",
+        "ios_version": "12.3 beta 2",
+        "build_number": "16F5129d"
+    },
+    {
+        "iboot_version": "iBoot-4513.260.80~30",
+        "ios_version": "12.3 beta 3",
+        "build_number": "16F5139e"
+    },
+    {
+        "iboot_version": "iBoot-4513.260.81~11",
+        "ios_version": "12.3 beta 4",
+        "build_number": "16F5148a"
+    },
+    {
+        "iboot_version": "iBoot-4513.260.81~11",
+        "ios_version": "12.3 beta 5",
+        "build_number": "16F5155a"
+    },
+    {
+        "iboot_version": "iBoot-4513.260.81~11",
+        "ios_version": "12.3 beta 6",
+        "build_number": "16F5156a"
+    },
+    {
+        "iboot_version": "iBoot-4513.260.81~7",
+        "ios_version": "12.3",
+        "build_number": "16F156"
+    },
+    {
+        "iboot_version": "iBoot-4513.260.81~7",
+        "ios_version": "12.3.1",
+        "build_number": "16F203"
+    },
+    {
+        "iboot_version": "iBoot-4513.260.81~7",
+        "ios_version": "12.3.2",
+        "build_number": "16F250"
+    },
+    {
+        "iboot_version": "iBoot-4513.260.81~15",
+        "ios_version": "12.3.1",
+        "build_number": "16F8202"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.8~24",
+        "ios_version": "12.4 beta",
+        "build_number": "16G5027g"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.8~24",
+        "ios_version": "12.4 beta 2",
+        "build_number": "16G5027i"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.11~19",
+        "ios_version": "12.4 beta 3",
+        "build_number": "16G5038d"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.12~39",
+        "ios_version": "12.4 beta 4",
+        "build_number": "16G5046d"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~22",
+        "ios_version": "12.4 beta 5",
+        "build_number": "16G5056d"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~22",
+        "ios_version": "12.4 beta 6",
+        "build_number": "16G5069a"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~22",
+        "ios_version": "12.4 beta 7",
+        "build_number": "16G5077a"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~26",
+        "ios_version": "12.4",
+        "build_number": "16G77"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~26",
+        "ios_version": "12.4.1",
+        "build_number": "16G102"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~26",
+        "ios_version": "12.4.2",
+        "build_number": "16G114"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~26",
+        "ios_version": "12.4.3",
+        "build_number": "16G130"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~26",
+        "ios_version": "12.4.4",
+        "build_number": "16G140"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~26",
+        "ios_version": "12.4.5",
+        "build_number": "16G161"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~26",
+        "ios_version": "12.4.6",
+        "build_number": "16G183"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~26",
+        "ios_version": "12.4.7",
+        "build_number": "16G192"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~26",
+        "ios_version": "12.4.8",
+        "build_number": "16G201"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~26",
+        "ios_version": "12.4.9",
+        "build_number": "16H5"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~39",
+        "ios_version": "12.5",
+        "build_number": "16H20"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~39",
+        "ios_version": "12.5.1",
+        "build_number": "16H22"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~39",
+        "ios_version": "12.5.2",
+        "build_number": "16H30"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~39",
+        "ios_version": "12.5.3",
+        "build_number": "16H41"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~39",
+        "ios_version": "12.5.4",
+        "build_number": "16H50"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~39",
+        "ios_version": "12.5.5",
+        "build_number": "16H62"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~39",
+        "ios_version": "12.5.6",
+        "build_number": "16H71"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~39",
+        "ios_version": "12.5.7",
+        "build_number": "16H81"
+    },
+    {
+        "iboot_version": "iBoot-4513.270.14~39",
+        "ios_version": "12.5.8",
+        "build_number": "16H88"
+    },
+    {
+        "iboot_version": "iBoot-5540.0.15.0.2~258",
+        "ios_version": "13.0 beta",
+        "build_number": "17A5492t"
+    },
+    {
+        "iboot_version": "iBoot-5540.0.49.0.1~183",
+        "ios_version": "13.0 beta 2",
+        "build_number": "17A5508m"
+    },
+    {
+        "iboot_version": "iBoot-5540.0.76~14",
+        "ios_version": "13.0 beta 3",
+        "build_number": "17A5522f & 17A5522g"
+    },
+    {
+        "iboot_version": "iBoot-5540.0.87.142.1~2",
+        "ios_version": "13.0 beta 4",
+        "build_number": "17A5534f"
+    },
+    {
+        "iboot_version": "iBoot-5540.0.117~24",
+        "ios_version": "13.0 beta 5",
+        "build_number": "17A5547d"
+    },
+    {
+        "iboot_version": "iBoot-5540.0.117.2~16",
+        "ios_version": "13.0 beta 6",
+        "build_number": "17A5556d"
+    },
+    {
+        "iboot_version": "iBoot-5540.0.117.3~6",
+        "ios_version": "13.0 beta 7",
+        "build_number": "17A5565b"
+    },
+    {
+        "iboot_version": "iBoot-5540.0.117.3~26",
+        "ios_version": "13.0 beta 8",
+        "build_number": "17A5572a"
+    },
+    {
+        "iboot_version": "iBoot-5540.0.117.3~18",
+        "ios_version": "13.0 GM",
+        "build_number": "17A577"
+    },
+    {
+        "iboot_version": "iBoot-5540.0.117.3~18",
+        "ios_version": "13.0",
+        "build_number": "17A577"
+    },
+    {
+        "iboot_version": "iBoot-5540.0.126~56",
+        "ios_version": "13.1 beta",
+        "build_number": "17A5821e"
+    },
+    {
+        "iboot_version": "iBoot-5540.0.129~21",
+        "ios_version": "13.1 beta 2",
+        "build_number": "17A5831c"
+    },
+    {
+        "iboot_version": "iBoot-5540.0.129~115",
+        "ios_version": "13.1 beta 3",
+        "build_number": "17A5837a"
+    },
+    {
+        "iboot_version": "iBoot-5540.0.129~199",
+        "ios_version": "13.1 beta 4",
+        "build_number": "17A5844a & 17A5844b"
+    },
+    {
+        "iboot_version": "iBoot-5540.0.129~161",
+        "ios_version": "13.1",
+        "build_number": "17A844"
+    },
+    {
+        "iboot_version": "iBoot-5540.0.129~161",
+        "ios_version": "13.1.1",
+        "build_number": "17A854"
+    },
+    {
+        "iboot_version": "iBoot-5540.0.129~161",
+        "ios_version": "13.1.2",
+        "build_number": "17A860 & 17A861"
+    },
+    {
+        "iboot_version": "iBoot-5540.0.129~250",
+        "ios_version": "13.1.3",
+        "build_number": "17A878"
+    },
+    {
+        "iboot_version": "iBoot-5540.40.50~31",
+        "ios_version": "13.2 beta",
+        "build_number": "17B5059g"
+    },
+    {
+        "iboot_version": "iBoot-5540.40.51~47",
+        "ios_version": "13.2 beta 2",
+        "build_number": "17B5068e"
+    },
+    {
+        "iboot_version": "iBoot-5540.40.51~190",
+        "ios_version": "13.2 beta 3",
+        "build_number": "17B5077a"
+    },
+    {
+        "iboot_version": "iBoot-5540.40.51~224",
+        "ios_version": "13.2 beta 4",
+        "build_number": "17B5084a"
+    },
+    {
+        "iboot_version": "iBoot-5540.40.51~223",
+        "ios_version": "13.2",
+        "build_number": "17B84"
+    },
+    {
+        "iboot_version": "iBoot-5540.40.51~223",
+        "ios_version": "13.2.2",
+        "build_number": "17B102"
+    },
+    {
+        "iboot_version": "iBoot-5540.40.51~223",
+        "ios_version": "13.2.3",
+        "build_number": "17B111"
+    },
+    {
+        "iboot_version": "iBoot-5540.40.51~223",
+        "ios_version": "13.3",
+        "build_number": "17C54"
+    },
+    {
+        "iboot_version": "iBoot-5540.60.6~89",
+        "ios_version": "13.3 beta",
+        "build_number": "17C5032d"
+    },
+    {
+        "iboot_version": "iBoot-5540.60.11~45",
+        "ios_version": "13.3 beta 2",
+        "build_number": "17C5038a"
+    },
+    {
+        "iboot_version": "iBoot-5540.60.11~127",
+        "ios_version": "13.3 beta 3",
+        "build_number": "17C5046a"
+    },
+    {
+        "iboot_version": "iBoot-5540.60.11~127",
+        "ios_version": "13.3 beta 4",
+        "build_number": "17C5053a"
+    },
+    {
+        "iboot_version": "iBoot-5540.60.11~30",
+        "ios_version": "13.3",
+        "build_number": "17C54"
+    },
+    {
+        "iboot_version": "iBoot-5540.80.1~87",
+        "ios_version": "13.3.1 beta",
+        "build_number": "17D5026c"
+    },
+    {
+        "iboot_version": "iBoot-5540.80.2~141",
+        "ios_version": "13.3.1 beta 2",
+        "build_number": "17D5044a"
+    },
+    {
+        "iboot_version": "iBoot-5540.80.2~141",
+        "ios_version": "13.3.1 beta 3",
+        "build_number": "17D5050a"
+    },
+    {
+        "iboot_version": "iBoot-5540.80.2~139",
+        "ios_version": "13.3.1",
+        "build_number": "17D50"
+    },
+    {
+        "iboot_version": "iBoot-5540.100.177.0.1~95",
+        "ios_version": "13.4 beta",
+        "build_number": "17E5223h"
+    },
+    {
+        "iboot_version": "iBoot-5540.100.190~100",
+        "ios_version": "13.4 beta 2",
+        "build_number": "17E5233g"
+    },
+    {
+        "iboot_version": "iBoot-5540.100.194~24",
+        "ios_version": "13.4 beta 3",
+        "build_number": "17E5241d"
+    },
+    {
+        "iboot_version": "iBoot-5540.102.2~27",
+        "ios_version": "13.4 beta 4",
+        "build_number": "17E5249a"
+    },
+    {
+        "iboot_version": "iBoot-5540.102.4~4",
+        "ios_version": "13.4 beta 5",
+        "build_number": "17E5255a"
+    },
+    {
+        "iboot_version": "iBoot-5540.102.4~2",
+        "ios_version": "13.4 beta 6",
+        "build_number": "17E255"
+    },
+    {
+        "iboot_version": "iBoot-5540.102.4~2",
+        "ios_version": "13.4",
+        "build_number": "17E255"
+    },
+    {
+        "iboot_version": "iBoot-5540.102.4~2",
+        "ios_version": "13.4.1",
+        "build_number": "17E262"
+    },
+    {
+        "iboot_version": "iBoot-5540.120.9~34",
+        "ios_version": "13.4.5 beta",
+        "build_number": "17F5034c"
+    },
+    {
+        "iboot_version": "iBoot-5540.120.14~45",
+        "ios_version": "13.4.5 beta 2",
+        "build_number": "17F5044d"
+    },
+    {
+        "iboot_version": "iBoot-5540.120.15.0.1~34",
+        "ios_version": "13.5 beta 3",
+        "build_number": "17F5054h"
+    },
+    {
+        "iboot_version": "iBoot-5540.120.17~56",
+        "ios_version": "13.5 beta 4",
+        "build_number": "17F5065a"
+    },
+    {
+        "iboot_version": "iBoot-5540.120.17~20",
+        "ios_version": "13.5 GM",
+        "build_number": "17F75"
+    },
+    {
+        "iboot_version": "iBoot-5540.120.17~20",
+        "ios_version": "13.5",
+        "build_number": "17F75"
+    },
+    {
+        "iboot_version": "iBoot-5540.120.17~20",
+        "ios_version": "13.5.1",
+        "build_number": "17F80"
+    },
+    {
+        "iboot_version": "iBoot-5540.140.5~29",
+        "ios_version": "13.5.5 beta",
+        "build_number": "17G5035d"
+    },
+    {
+        "iboot_version": "iBoot-5540.140.7~39",
+        "ios_version": "13.6 beta 2",
+        "build_number": "17G5045c"
+    },
+    {
+        "iboot_version": "iBoot-5540.140.12~15",
+        "ios_version": "13.6 beta 3",
+        "build_number": "17G5059c"
+    },
+    {
+        "iboot_version": "iBoot-5540.140.12~20",
+        "ios_version": "13.6 GM",
+        "build_number": "17G68"
+    },
+    {
+        "iboot_version": "iBoot-5540.140.12~20",
+        "ios_version": "13.6",
+        "build_number": "17G68"
+    },
+    {
+        "iboot_version": "iBoot-5540.140.12~20",
+        "ios_version": "13.6.1",
+        "build_number": "17G80"
+    },
+    {
+        "iboot_version": "iBoot-5540.140.12~44",
+        "ios_version": "13.7 beta",
+        "build_number": "17H33"
+    },
+    {
+        "iboot_version": "iBoot-5540.140.12~44",
+        "ios_version": "13.7",
+        "build_number": "17H35"
+    },
+    {
+        "iboot_version": "iBoot-6603.0.0.110.6~14",
+        "ios_version": "14.0 beta",
+        "build_number": "18A5301v"
+    },
+    {
+        "iboot_version": "iBoot-6631.0.0.0.1~157",
+        "ios_version": "14.0 beta 2",
+        "build_number": "18A5319i"
+    },
+    {
+        "iboot_version": "iBoot-6671.0.0.0.6~700",
+        "ios_version": "14.0 beta 3",
+        "build_number": "18A5332f"
+    },
+    {
+        "iboot_version": "iBoot-6723.0.7.0.2~42",
+        "ios_version": "14.0 beta 4",
+        "build_number": "18A5342e"
+    },
+    {
+        "iboot_version": "iBoot-6723.0.34~191",
+        "ios_version": "14.0 beta 5",
+        "build_number": "18A5351d"
+    },
+    {
+        "iboot_version": "iBoot-6723.0.43~14",
+        "ios_version": "14.0 beta 6",
+        "build_number": "18A5357e"
+    },
+    {
+        "iboot_version": "iBoot-6723.0.48~2",
+        "ios_version": "14.0 beta 7",
+        "build_number": "18A5369b"
+    },
+    {
+        "iboot_version": "iBoot-6723.0.48~2",
+        "ios_version": "14.0 beta 8",
+        "build_number": "18A5373a"
+    },
+    {
+        "iboot_version": "iBoot-6723.0.48~25",
+        "ios_version": "14.0 GM",
+        "build_number": "18A373"
+    },
+    {
+        "iboot_version": "iBoot-6723.0.48~25",
+        "ios_version": "14.0",
+        "build_number": "18A373"
+    },
+    {
+        "iboot_version": "iBoot-6723.0.48~25",
+        "ios_version": "14.0.1",
+        "build_number": "18A393"
+    },
+    {
+        "iboot_version": "iBoot-6723.11.41~52",
+        "ios_version": "14.1 GM",
+        "build_number": "18A8395"
+    },
+    {
+        "iboot_version": "iBoot-6723.11.41~52",
+        "ios_version": "14.1",
+        "build_number": "18A8395"
+    },
+    {
+        "iboot_version": "iBoot-6723.40.106~178",
+        "ios_version": "14.2 beta",
+        "build_number": "18B5052h & 18B5052i"
+    },
+    {
+        "iboot_version": "iBoot-6723.40.120.0.2~173",
+        "ios_version": "14.2 beta 2",
+        "build_number": "18B5061e"
+    },
+    {
+        "iboot_version": "iBoot-6723.40.151~83",
+        "ios_version": "14.2 beta 3",
+        "build_number": "18B5072f"
+    },
+    {
+        "iboot_version": "iBoot-6723.42.3~2",
+        "ios_version": "14.2 beta 4",
+        "build_number": "18B5083a"
+    },
+    {
+        "iboot_version": "iBoot-6723.42.3~1",
+        "ios_version": "14.2 RC",
+        "build_number": "18B91"
+    },
+    {
+        "iboot_version": "iBoot-6723.42.3~1",
+        "ios_version": "14.2",
+        "build_number": "18B92"
+    },
+    {
+        "iboot_version": "iBoot-6723.42.4~2",
+        "ios_version": "14.2",
+        "build_number": "18B111"
+    },
+    {
+        "iboot_version": "iBoot-6723.42.4~6",
+        "ios_version": "14.2.1",
+        "build_number": "18B121"
+    },
+    {
+        "iboot_version": "iBoot-6723.60.60.0.2~164",
+        "ios_version": "14.3 beta",
+        "build_number": "18C5044f"
+    },
+    {
+        "iboot_version": "iBoot-6723.62.2~35",
+        "ios_version": "14.3 beta 2",
+        "build_number": "18C5054c"
+    },
+    {
+        "iboot_version": "iBoot-6723.62.2~35",
+        "ios_version": "14.3 beta 3",
+        "build_number": "18C5061a"
+    },
+    {
+        "iboot_version": "iBoot-6723.62.3~1",
+        "ios_version": "14.3 RC",
+        "build_number": "18C65"
+    },
+    {
+        "iboot_version": "iBoot-6723.62.3~1",
+        "ios_version": "14.3 RC 2",
+        "build_number": "18C66"
+    },
+    {
+        "iboot_version": "iBoot-6723.62.3~1",
+        "ios_version": "14.3",
+        "build_number": "18C66"
+    },
+    {
+        "iboot_version": "iBoot-6723.80.14~43",
+        "ios_version": "14.4 beta",
+        "build_number": "18D5030e"
+    },
+    {
+        "iboot_version": "iBoot-6723.80.17~44",
+        "ios_version": "14.4 beta 2",
+        "build_number": "18D5043d"
+    },
+    {
+        "iboot_version": "iBoot-6723.80.19~2",
+        "ios_version": "14.4 RC",
+        "build_number": "18D52"
+    },
+    {
+        "iboot_version": "iBoot-6723.80.19~2",
+        "ios_version": "14.4",
+        "build_number": "18D52"
+    },
+    {
+        "iboot_version": "iBoot-6723.80.19~2",
+        "ios_version": "14.4.1",
+        "build_number": "18D61"
+    },
+    {
+        "iboot_version": "iBoot-6723.80.19~2",
+        "ios_version": "14.4.2",
+        "build_number": "18D70"
+    },
+    {
+        "iboot_version": "iBoot-6723.100.321.112.1~1",
+        "ios_version": "14.5 beta",
+        "build_number": "18E5140j & 18E5140k"
+    },
+    {
+        "iboot_version": "iBoot-6723.100.340.122.1~4",
+        "ios_version": "14.5 beta 2",
+        "build_number": "18E5154f"
+    },
+    {
+        "iboot_version": "iBoot-6723.100.360~55",
+        "ios_version": "14.5 beta 3",
+        "build_number": "18E5164h"
+    },
+    {
+        "iboot_version": "iBoot-6723.102.4~2",
+        "ios_version": "14.5 beta 4",
+        "build_number": "18E5178a"
+    },
+    {
+        "iboot_version": "iBoot-6723.102.4~16",
+        "ios_version": "14.5 beta 5",
+        "build_number": "18E5186a"
+    },
+    {
+        "iboot_version": "iBoot-6723.102.4~28",
+        "ios_version": "14.5 beta 6",
+        "build_number": "18E5194a"
+    },
+    {
+        "iboot_version": "iBoot-6723.102.4~28",
+        "ios_version": "14.5 beta 7",
+        "build_number": "18E5198a"
+    },
+    {
+        "iboot_version": "iBoot-6723.102.4~28",
+        "ios_version": "14.5 beta 8",
+        "build_number": "18E5199a"
+    },
+    {
+        "iboot_version": "iBoot-6723.102.4~11",
+        "ios_version": "14.5 RC",
+        "build_number": "18E199"
+    },
+    {
+        "iboot_version": "iBoot-6723.102.4~11",
+        "ios_version": "14.5",
+        "build_number": "18E199"
+    },
+    {
+        "iboot_version": "iBoot-6723.102.4~38",
+        "ios_version": "14.5.1",
+        "build_number": "18E212"
+    },
+    {
+        "iboot_version": "iBoot-6723.120.33.0.1~156",
+        "ios_version": "14.6 beta",
+        "build_number": "18F5046e & 18F5046f"
+    },
+    {
+        "iboot_version": "iBoot-6723.120.35~202",
+        "ios_version": "14.6 beta 2",
+        "build_number": "18F5055b"
+    },
+    {
+        "iboot_version": "iBoot-6723.120.36~246",
+        "ios_version": "14.6 beta 3",
+        "build_number": "18F5065a"
+    },
+    {
+        "iboot_version": "iBoot-6723.120.36~400",
+        "ios_version": "14.6 RC",
+        "build_number": "18F71"
+    },
+    {
+        "iboot_version": "iBoot-6723.120.36~400",
+        "ios_version": "14.6 RC 2",
+        "build_number": "18F72"
+    },
+    {
+        "iboot_version": "iBoot-6723.120.36~400",
+        "ios_version": "14.6",
+        "build_number": "18F72"
+    },
+    {
+        "iboot_version": "iBoot-6723.120.36~465",
+        "ios_version": "14.7 beta",
+        "build_number": "18G5023c"
+    },
+    {
+        "iboot_version": "iBoot-6723.120.36~607",
+        "ios_version": "14.7 beta 2",
+        "build_number": "18G5033e"
+    },
+    {
+        "iboot_version": "iBoot-6723.120.36~810",
+        "ios_version": "14.7 beta 3",
+        "build_number": "18G5042c"
+    },
+    {
+        "iboot_version": "iBoot-6723.140.1~42",
+        "ios_version": "14.7 beta 4",
+        "build_number": "18G5052d"
+    },
+    {
+        "iboot_version": "iBoot-6723.140.2~65",
+        "ios_version": "14.7 beta 5",
+        "build_number": "18G5063a"
+    },
+    {
+        "iboot_version": "iBoot-6723.140.2~60",
+        "ios_version": "14.7 RC",
+        "build_number": "18G68"
+    },
+    {
+        "iboot_version": "iBoot-6723.140.2~60",
+        "ios_version": "14.7",
+        "build_number": "18G69 & 18G70"
+    },
+    {
+        "iboot_version": "iBoot-6723.140.2~60",
+        "ios_version": "14.7.1",
+        "build_number": "18G82"
+    },
+    {
+        "iboot_version": "iBoot-6723.140.2~82",
+        "ios_version": "14.8",
+        "build_number": "18H17"
+    },
+    {
+        "iboot_version": "iBoot-6723.140.2~82",
+        "ios_version": "14.8.1",
+        "build_number": "18H107"
+    },
+    {
+        "iboot_version": "iBoot-7429.0.72.112.2~1",
+        "ios_version": "15.0 beta",
+        "build_number": "19A5261w"
+    },
+    {
+        "iboot_version": "iBoot-7429.0.92.100.7",
+        "ios_version": "15.0 factory",
+        "build_number": "19A72691n"
+    },
+    {
+        "iboot_version": "iBoot-7429.0.133.0.1~13",
+        "ios_version": "15.0 beta 2",
+        "build_number": "19A5281h & 19A5281j"
+    },
+    {
+        "iboot_version": "iBoot-7429.0.133.100.4",
+        "ios_version": "15.0 factory",
+        "build_number": "19A22860t"
+    },
+    {
+        "iboot_version": "iBoot-7429.0.162.0.4~182",
+        "ios_version": "15.0 beta 3",
+        "build_number": "19A5297e"
+    },
+    {
+        "iboot_version": "iBoot-7429.0.207.142.1~1",
+        "ios_version": "15.0 beta 4",
+        "build_number": "19A5307g"
+    },
+    {
+        "iboot_version": "iBoot-7429.10.8.152.1~5",
+        "ios_version": "15.0 beta 5",
+        "build_number": "19A5318f"
+    },
+    {
+        "iboot_version": "iBoot-7429.12.4.162.1~3",
+        "ios_version": "15.0 beta 6",
+        "build_number": "19A5325f"
+    },
+    {
+        "iboot_version": "iBoot-7429.12.13~2",
+        "ios_version": "15.0 beta 7",
+        "build_number": "19A5337a"
+    },
+    {
+        "iboot_version": "iBoot-7429.12.14~4",
+        "ios_version": "15.0 beta 8",
+        "build_number": "19A5340a"
+    },
+    {
+        "iboot_version": "iBoot-7429.12.15~30",
+        "ios_version": "15.0 RC",
+        "build_number": "19A344"
+    },
+    {
+        "iboot_version": "iBoot-7429.12.15~35",
+        "ios_version": "15.0",
+        "build_number": "19A346"
+    },
+    {
+        "iboot_version": "iBoot-7429.12.15~52",
+        "ios_version": "15.0.1",
+        "build_number": "19A348"
+    },
+    {
+        "iboot_version": "iBoot-7429.12.15~59",
+        "ios_version": "15.0.2",
+        "build_number": "19A404"
+    },
+    {
+        "iboot_version": "iBoot-7429.40.68~16",
+        "ios_version": "15.1 beta",
+        "build_number": "19B5042h"
+    },
+    {
+        "iboot_version": "iBoot-7429.40.84.122.2~1",
+        "ios_version": "15.1 beta 2",
+        "build_number": "19B5052f"
+    },
+    {
+        "iboot_version": "iBoot-7429.42.1~1",
+        "ios_version": "15.1 beta 3",
+        "build_number": "19B5060d"
+    },
+    {
+        "iboot_version": "iBoot-7429.42.2~3",
+        "ios_version": "15.1 beta 4",
+        "build_number": "19B5068a"
+    },
+    {
+        "iboot_version": "iBoot-7429.42.2~1",
+        "ios_version": "15.1 RC",
+        "build_number": "19B74"
+    },
+    {
+        "iboot_version": "iBoot-7429.42.2~1",
+        "ios_version": "15.1 RC 2",
+        "build_number": "19B75"
+    },
+    {
+        "iboot_version": "iBoot-7429.42.2~1",
+        "ios_version": "15.1",
+        "build_number": "19B74 & 19B75"
+    },
+    {
+        "iboot_version": "iBoot-7429.42.2~1",
+        "ios_version": "15.1.1",
+        "build_number": "19B81"
+    },
+    {
+        "iboot_version": "iBoot-7429.60.27.0.1~77",
+        "ios_version": "15.2 beta",
+        "build_number": "19C5026i"
+    },
+    {
+        "iboot_version": "iBoot-7429.60.41~8",
+        "ios_version": "15.2 beta 2",
+        "build_number": "19C5036e"
+    },
+    {
+        "iboot_version": "iBoot-7429.60.47~13",
+        "ios_version": "15.2 beta 3",
+        "build_number": "19C5044b"
+    },
+    {
+        "iboot_version": "iBoot-7429.62.1~6",
+        "ios_version": "15.2 beta 4",
+        "build_number": "19C5050b"
+    },
+    {
+        "iboot_version": "iBoot-7429.62.1~1",
+        "ios_version": "15.2 RC",
+        "build_number": "19C56"
+    },
+    {
+        "iboot_version": "iBoot-7429.62.1~1",
+        "ios_version": "15.2 RC 2",
+        "build_number": "19C57"
+    },
+    {
+        "iboot_version": "iBoot-7429.62.1~1",
+        "ios_version": "15.2",
+        "build_number": "19C56 & 19C57"
+    },
+    {
+        "iboot_version": "iBoot-7429.62.1~8",
+        "ios_version": "15.2.1",
+        "build_number": "19C63"
+    },
+    {
+        "iboot_version": "iBoot-7429.80.17~40",
+        "ios_version": "15.3 beta",
+        "build_number": "19D5026g"
+    },
+    {
+        "iboot_version": "iBoot-7429.80.33~14",
+        "ios_version": "15.3 beta 2",
+        "build_number": "19D5040e"
+    },
+    {
+        "iboot_version": "iBoot-7429.82.1~2",
+        "ios_version": "15.3 RC",
+        "build_number": "19D49"
+    },
+    {
+        "iboot_version": "iBoot-7429.82.1~2",
+        "ios_version": "15.3",
+        "build_number": "19D50"
+    },
+    {
+        "iboot_version": "iBoot-7429.82.1~2",
+        "ios_version": "15.3.1",
+        "build_number": "19D52"
+    },
+    {
+        "iboot_version": "iBoot-7459.100.487~25",
+        "ios_version": "15.4 beta",
+        "build_number": "19E5209h"
+    },
+    {
+        "iboot_version": "iBoot-7459.100.494.122.1~2",
+        "ios_version": "15.4 beta 2",
+        "build_number": "19E5219e"
+    },
+    {
+        "iboot_version": "iBoot-7459.100.504.0.1~122",
+        "ios_version": "15.4 beta 3",
+        "build_number": "19E5225g"
+    },
+    {
+        "iboot_version": "iBoot-7459.102.3~26",
+        "ios_version": "15.4 beta 4",
+        "build_number": "19E5235a"
+    },
+    {
+        "iboot_version": "iBoot-7459.102.5~2",
+        "ios_version": "15.4 beta 5",
+        "build_number": "19E5241a"
+    },
+    {
+        "iboot_version": "iBoot-7459.102.5~1",
+        "ios_version": "15.4 RC",
+        "build_number": "19E241"
+    },
+    {
+        "iboot_version": "iBoot-7459.102.5~1",
+        "ios_version": "15.4",
+        "build_number": "19E241"
+    },
+    {
+        "iboot_version": "iBoot-7459.102.5~1",
+        "ios_version": "15.4.1",
+        "build_number": "19E258"
+    },
+    {
+        "iboot_version": "iBoot-7459.120.39.112.1~1",
+        "ios_version": "15.5 beta",
+        "build_number": "19F5047e"
+    },
+    {
+        "iboot_version": "iBoot-7459.120.45.0.4~107",
+        "ios_version": "15.5 beta 2",
+        "build_number": "19F5057e"
+    },
+    {
+        "iboot_version": "iBoot-7459.120.56.0.2~17",
+        "ios_version": "15.5 beta 3",
+        "build_number": "19F5062g"
+    },
+    {
+        "iboot_version": "iBoot-7459.120.62.0.3~31",
+        "ios_version": "15.5 beta 4",
+        "build_number": "19F5070b"
+    },
+    {
+        "iboot_version": "iBoot-7459.120.62.0.3~30",
+        "ios_version": "15.5 RC",
+        "build_number": "19F77"
+    },
+    {
+        "iboot_version": "iBoot-7459.120.62.0.3~30",
+        "ios_version": "15.5",
+        "build_number": "19F77"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.8~31",
+        "ios_version": "15.6 beta",
+        "build_number": "19G5027e"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.10~19",
+        "ios_version": "15.6 beta 2",
+        "build_number": "19G5037d"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.12.0.1~66",
+        "ios_version": "15.6 beta 3",
+        "build_number": "19G5046d"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~8",
+        "ios_version": "15.6 beta 4",
+        "build_number": "19G5056c"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~39",
+        "ios_version": "15.6 beta 5",
+        "build_number": "19G5063a"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~19",
+        "ios_version": "15.6 RC",
+        "build_number": "19G69"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~19",
+        "ios_version": "15.6 RC 2",
+        "build_number": "19G71"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~19",
+        "ios_version": "15.6",
+        "build_number": "19G71"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~47",
+        "ios_version": "15.6.1",
+        "build_number": "19G82"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~49",
+        "ios_version": "15.7 RC",
+        "build_number": "19H12"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~49",
+        "ios_version": "15.7",
+        "build_number": "19H12"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~49",
+        "ios_version": "15.7.1 RC",
+        "build_number": "19H115"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~49",
+        "ios_version": "15.7.1",
+        "build_number": "19H117"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~49",
+        "ios_version": "15.7.2 RC",
+        "build_number": "19H218"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~49",
+        "ios_version": "15.7.2",
+        "build_number": "19H218"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~53",
+        "ios_version": "15.7.3 RC",
+        "build_number": "19H307"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~53",
+        "ios_version": "15.7.3",
+        "build_number": "19H307"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~55",
+        "ios_version": "15.7.4 RC",
+        "build_number": "19H321"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~55",
+        "ios_version": "15.7.4",
+        "build_number": "19H321"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~55",
+        "ios_version": "15.7.5",
+        "build_number": "19H332"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~56",
+        "ios_version": "15.7.6 RC",
+        "build_number": "19H349"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~56",
+        "ios_version": "15.7.6",
+        "build_number": "19H349"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~56",
+        "ios_version": "15.7.7",
+        "build_number": "19H357"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~56",
+        "ios_version": "15.7.8 RC",
+        "build_number": "19H364"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~56",
+        "ios_version": "15.7.8",
+        "build_number": "19H364"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~56",
+        "ios_version": "15.7.9",
+        "build_number": "19H365"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~66",
+        "ios_version": "15.8 RC",
+        "build_number": "19H370"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~66",
+        "ios_version": "15.8",
+        "build_number": "19H370"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~66",
+        "ios_version": "15.8.1 RC",
+        "build_number": "19H380"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~66",
+        "ios_version": "15.8.1",
+        "build_number": "19H380"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~66",
+        "ios_version": "15.8.2 RC",
+        "build_number": "19H384"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~66",
+        "ios_version": "15.8.2",
+        "build_number": "19H384"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~66",
+        "ios_version": "15.8.3 RC",
+        "build_number": "19H386"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~66",
+        "ios_version": "15.8.3",
+        "build_number": "19H386"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~66",
+        "ios_version": "15.8.4",
+        "build_number": "19H390"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~66",
+        "ios_version": "15.8.5 RC",
+        "build_number": "19H394"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~66",
+        "ios_version": "15.8.5",
+        "build_number": "19H394"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~66",
+        "ios_version": "15.8.6",
+        "build_number": "19H402"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~66",
+        "ios_version": "15.8.7",
+        "build_number": "19H411"
+    },
+    {
+        "iboot_version": "iBoot-7459.140.15~66",
+        "ios_version": "15.8.8",
+        "build_number": "19H422"
+    },
+    {
+        "iboot_version": "iBoot-8140.0.0.0.3",
+        "ios_version": "16.0",
+        "build_number": "20A207a"
+    },
+    {
+        "iboot_version": "iBoot-8419.0.42.112.1~32",
+        "ios_version": "16.0 beta",
+        "build_number": "20A5283p"
+    },
+    {
+        "iboot_version": "iBoot-8419.0.46.101.12",
+        "ios_version": "16.0 factory",
+        "build_number": "20A92871d"
+    },
+    {
+        "iboot_version": "iBoot-8419.0.46.101.12",
+        "ios_version": "16.0 factory",
+        "build_number": "20A92871f"
+    },
+    {
+        "iboot_version": "iBoot-8419.0.79.0.2~458",
+        "ios_version": "16.0 beta 2",
+        "build_number": "20A5303i"
+    },
+    {
+        "iboot_version": "iBoot-8419.0.113.0.1~6",
+        "ios_version": "16.0 beta 3",
+        "build_number": "20A5312g & 20A5312j"
+    },
+    {
+        "iboot_version": "iBoot-8419.0.151.0.1~172",
+        "ios_version": "16.0 beta 4",
+        "build_number": "20A5328h"
+    },
+    {
+        "iboot_version": "iBoot-8419.2.3~21",
+        "ios_version": "16.0 beta 5",
+        "build_number": "20A5339d"
+    },
+    {
+        "iboot_version": "iBoot-8419.2.4~7",
+        "ios_version": "16.0 beta 6",
+        "build_number": "20A5349b"
+    },
+    {
+        "iboot_version": "iBoot-8419.2.4~7",
+        "ios_version": "16.0 beta 7",
+        "build_number": "20A5356a"
+    },
+    {
+        "iboot_version": "iBoot-8419.2.4~7",
+        "ios_version": "16.0 beta 8",
+        "build_number": "20A5358a"
+    },
+    {
+        "iboot_version": "iBoot-8419.2.4~5",
+        "ios_version": "16.0 RC",
+        "build_number": "20A362"
+    },
+    {
+        "iboot_version": "iBoot-8419.2.4~5",
+        "ios_version": "16.0",
+        "build_number": "20A362"
+    },
+    {
+        "iboot_version": "iBoot-8419.22.5~17",
+        "ios_version": "16.0",
+        "build_number": "20A8372"
+    },
+    {
+        "iboot_version": "iBoot-8419.2.4~5",
+        "ios_version": "16.0.1",
+        "build_number": "20A371"
+    },
+    {
+        "iboot_version": "iBoot-8419.2.4~5",
+        "ios_version": "16.0.2",
+        "build_number": "20A380"
+    },
+    {
+        "iboot_version": "iBoot-8419.2.4~71",
+        "ios_version": "16.0.3",
+        "build_number": "20A392"
+    },
+    {
+        "iboot_version": "iBoot-8419.40.47.0.1~118",
+        "ios_version": "16.1 beta",
+        "build_number": "20B5027f"
+    },
+    {
+        "iboot_version": "iBoot-8419.40.90.132.1~1",
+        "ios_version": "16.1 beta 2",
+        "build_number": "20B5045d"
+    },
+    {
+        "iboot_version": "iBoot-8419.40.95.0.1~96",
+        "ios_version": "16.1 beta 3",
+        "build_number": "20B5050f"
+    },
+    {
+        "iboot_version": "iBoot-8419.40.102.0.2~182",
+        "ios_version": "16.1 beta 4",
+        "build_number": "20B5056e"
+    },
+    {
+        "iboot_version": "iBoot-8419.40.112~28",
+        "ios_version": "16.1 beta 5",
+        "build_number": "20B5064c"
+    },
+    {
+        "iboot_version": "iBoot-8419.40.112~65",
+        "ios_version": "16.1 beta 6",
+        "build_number": "20B5072b"
+    },
+    {
+        "iboot_version": "iBoot-8419.40.112~64",
+        "ios_version": "16.1 RC",
+        "build_number": "20B79"
+    },
+    {
+        "iboot_version": "iBoot-8419.40.112~64",
+        "ios_version": "16.1",
+        "build_number": "20B82"
+    },
+    {
+        "iboot_version": "iBoot-8419.40.112~64",
+        "ios_version": "16.1.1",
+        "build_number": "20B101"
+    },
+    {
+        "iboot_version": "iBoot-8419.40.112~64",
+        "ios_version": "16.1.2",
+        "build_number": "20B110"
+    },
+    {
+        "iboot_version": "iBoot-8419.60.31.112.1~2",
+        "ios_version": "16.2 beta",
+        "build_number": "20C5032e"
+    },
+    {
+        "iboot_version": "iBoot-8419.60.38.122.1~1",
+        "ios_version": "16.2 beta 2",
+        "build_number": "20C5043e"
+    },
+    {
+        "iboot_version": "iBoot-8419.60.44~52",
+        "ios_version": "16.2 beta 3",
+        "build_number": "20C5049e"
+    },
+    {
+        "iboot_version": "iBoot-8419.60.44~182",
+        "ios_version": "16.2 beta 4",
+        "build_number": "20C5058d"
+    },
+    {
+        "iboot_version": "iBoot-8419.60.44~314",
+        "ios_version": "16.2 RC",
+        "build_number": "20C65"
+    },
+    {
+        "iboot_version": "iBoot-8419.60.44~314",
+        "ios_version": "16.2",
+        "build_number": "20C65"
+    },
+    {
+        "iboot_version": "iBoot-8419.80.3~11",
+        "ios_version": "16.3 beta",
+        "build_number": "20D5024e"
+    },
+    {
+        "iboot_version": "iBoot-8419.80.4.122.1~1",
+        "ios_version": "16.3 beta 2",
+        "build_number": "20D5035i"
+    },
+    {
+        "iboot_version": "iBoot-8419.82.1~1",
+        "ios_version": "16.3 RC",
+        "build_number": "20D47"
+    },
+    {
+        "iboot_version": "iBoot-8419.82.1~1",
+        "ios_version": "16.3",
+        "build_number": "20D47"
+    },
+    {
+        "iboot_version": "iBoot-8419.82.1~1",
+        "ios_version": "16.3.1",
+        "build_number": "20D67"
+    },
+    {
+        "iboot_version": "iBoot-8422.100.610.502.1~2",
+        "ios_version": "16.4 beta",
+        "build_number": "20E5212f"
+    },
+    {
+        "iboot_version": "iBoot-8422.100.640.0.1~10",
+        "ios_version": "16.4 beta 2",
+        "build_number": "20E5223e"
+    },
+    {
+        "iboot_version": "iBoot-8422.100.645.0.1~34",
+        "ios_version": "16.4 beta 3",
+        "build_number": "20E5229e"
+    },
+    {
+        "iboot_version": "iBoot-8422.100.650~48",
+        "ios_version": "16.4 beta 4",
+        "build_number": "20E5239b"
+    },
+    {
+        "iboot_version": "iBoot-8422.100.650~104",
+        "ios_version": "16.4 RC",
+        "build_number": "20E246"
+    },
+    {
+        "iboot_version": "iBoot-8422.100.650~104",
+        "ios_version": "16.4",
+        "build_number": "20E246 and 20E247"
+    },
+    {
+        "iboot_version": "iBoot-8422.100.650~104",
+        "ios_version": "16.4.1",
+        "build_number": "20E252"
+    },
+    {
+        "iboot_version": "iBoot-8422.120.33~23",
+        "ios_version": "16.5 beta",
+        "build_number": "20F5028e"
+    },
+    {
+        "iboot_version": "iBoot-8422.120.55~11",
+        "ios_version": "16.5 beta 2",
+        "build_number": "20F5039e"
+    },
+    {
+        "iboot_version": "iBoot-8422.120.65~46",
+        "ios_version": "16.5 beta 3",
+        "build_number": "20F5050f"
+    },
+    {
+        "iboot_version": "iBoot-8422.120.66~23",
+        "ios_version": "16.5 beta 4",
+        "build_number": "20F5059a"
+    },
+    {
+        "iboot_version": "iBoot-8422.120.66~7",
+        "ios_version": "16.5 RC",
+        "build_number": "20F65"
+    },
+    {
+        "iboot_version": "iBoot-8422.120.66~7",
+        "ios_version": "16.5 RC 2",
+        "build_number": "20F66"
+    },
+    {
+        "iboot_version": "iBoot-8422.120.66~7",
+        "ios_version": "16.5",
+        "build_number": "20F66"
+    },
+    {
+        "iboot_version": "iBoot-8422.122.1~2",
+        "ios_version": "16.5.1",
+        "build_number": "20F75"
+    },
+    {
+        "iboot_version": "iBoot-8422.120.33~23",
+        "ios_version": "16.6 beta",
+        "build_number": "20G5026e"
+    },
+    {
+        "iboot_version": "iBoot-8422.140.32~75",
+        "ios_version": "16.6 beta 2",
+        "build_number": "20G5037d"
+    },
+    {
+        "iboot_version": "iBoot-8422.140.46.0.1~13",
+        "ios_version": "16.6 beta 3",
+        "build_number": "20G5047d"
+    },
+    {
+        "iboot_version": "iBoot-8422.140.50.0.2~15",
+        "ios_version": "16.6 beta 4",
+        "build_number": "20G5058d"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.1~2",
+        "ios_version": "16.6 beta 5",
+        "build_number": "20G5070a"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2~1",
+        "ios_version": "16.6 RC",
+        "build_number": "20G75"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2~1",
+        "ios_version": "16.6",
+        "build_number": "20G75"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2~1",
+        "ios_version": "16.6.1",
+        "build_number": "20G81"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2~4",
+        "ios_version": "16.7 RC",
+        "build_number": "20H18"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2~4",
+        "ios_version": "16.7",
+        "build_number": "20H19"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2~4",
+        "ios_version": "16.7.1",
+        "build_number": "20H30"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~1",
+        "ios_version": "16.7.2 RC",
+        "build_number": "20H115"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~1",
+        "ios_version": "16.7.2",
+        "build_number": "20H115"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~3",
+        "ios_version": "16.7.3 RC",
+        "build_number": "20H232"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~3",
+        "ios_version": "16.7.3",
+        "build_number": "20H232"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~3",
+        "ios_version": "16.7.4",
+        "build_number": "20H240"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~3",
+        "ios_version": "16.7.5 RC",
+        "build_number": "20H307"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~3",
+        "ios_version": "16.7.5",
+        "build_number": "20H307"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~11",
+        "ios_version": "16.7.6 RC",
+        "build_number": "20H320"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~11",
+        "ios_version": "16.7.6",
+        "build_number": "20H320"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~11",
+        "ios_version": "16.7.7",
+        "build_number": "20H330"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~11",
+        "ios_version": "16.7.8 RC",
+        "build_number": "20H343"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~11",
+        "ios_version": "16.7.8",
+        "build_number": "20H343"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~12",
+        "ios_version": "16.7.9 RC",
+        "build_number": "20H348"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~12",
+        "ios_version": "16.7.9",
+        "build_number": "20H348"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~12",
+        "ios_version": "16.7.10",
+        "build_number": "20H350"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~12",
+        "ios_version": "16.7.11",
+        "build_number": "20H360"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~12",
+        "ios_version": "16.7.12 RC",
+        "build_number": "20H364"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~12",
+        "ios_version": "16.7.12",
+        "build_number": "20H364"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~12",
+        "ios_version": "16.7.13",
+        "build_number": "20H365"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~12",
+        "ios_version": "16.7.14",
+        "build_number": "20H370"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~12",
+        "ios_version": "16.7.15",
+        "build_number": "20H380"
+    },
+    {
+        "iboot_version": "iBoot-8422.142.2.700.1~12",
+        "ios_version": "16.7.16",
+        "build_number": "20H392"
+    },
+    {
+        "iboot_version": "iBoot-8737.0.0.101.4",
+        "ios_version": "17.0",
+        "build_number": "21A70691t"
+    },
+    {
+        "iboot_version": "iBoot-9275.0.0.101.12",
+        "ios_version": "17.0",
+        "build_number": "21A71271v"
+    },
+    {
+        "iboot_version": "iBoot-9717.0.0.105.5",
+        "ios_version": "17.0",
+        "build_number": "21A61831m and 21A61831p"
+    },
+    {
+        "iboot_version": "iBoot-9717.0.0.108.4",
+        "ios_version": "17.0",
+        "build_number": "?"
+    },
+    {
+        "iboot_version": "iBoot-10061.0.0.100.8",
+        "ios_version": "17.0",
+        "build_number": "?"
+    },
+    {
+        "iboot_version": "iBoot-10151.0.82.502.1",
+        "ios_version": "17.0 beta",
+        "build_number": "21A5248v"
+    },
+    {
+        "iboot_version": "iBoot-10151.0.156.502.1~4",
+        "ios_version": "17.0 beta 2",
+        "build_number": "21A5268h"
+    },
+    {
+        "iboot_version": "iBoot-10151.0.156.0.3~652",
+        "ios_version": "17.0 beta 3",
+        "build_number": "21A5277h & 21A5277j"
+    },
+    {
+        "iboot_version": "iBoot-10151.0.255.0.4~45",
+        "ios_version": "17.0 beta 4",
+        "build_number": "21A5291h & 21A5291j"
+    },
+    {
+        "iboot_version": "iBoot-10151.0.305.0.1~68",
+        "ios_version": "17.0 beta 5",
+        "build_number": "21A5303d"
+    },
+    {
+        "iboot_version": "iBoot-10151.2.7~2",
+        "ios_version": "17.0 beta 6",
+        "build_number": "21A5312c"
+    },
+    {
+        "iboot_version": "iBoot-10151.2.12~2",
+        "ios_version": "17.0 beta 7",
+        "build_number": "21A5319a"
+    },
+    {
+        "iboot_version": "iBoot-10151.2.12~27",
+        "ios_version": "17.0 beta 8",
+        "build_number": "21A5326a"
+    },
+    {
+        "iboot_version": "iBoot-10151.2.12~25",
+        "ios_version": "17.0 RC",
+        "build_number": "21A329"
+    },
+    {
+        "iboot_version": "iBoot-10151.2.12~25",
+        "ios_version": "17.0",
+        "build_number": "21A329 & 21A331"
+    },
+    {
+        "iboot_version": "iBoot-10151.2.12~108",
+        "ios_version": "17.0.1",
+        "build_number": "21A340"
+    },
+    {
+        "iboot_version": "iBoot-10151.2.12~108",
+        "ios_version": "17.0.2",
+        "build_number": "21A350 & 21A351"
+    },
+    {
+        "iboot_version": "iBoot-10151.2.12~108",
+        "ios_version": "17.0.3",
+        "build_number": "21A360"
+    },
+    {
+        "iboot_version": "iBoot-10151.40.132.502.1~1",
+        "ios_version": "17.1 beta",
+        "build_number": "21B5045h"
+    },
+    {
+        "iboot_version": "iBoot-10151.40.171.502.1~1",
+        "ios_version": "17.1 beta 2",
+        "build_number": "21B5056e"
+    },
+    {
+        "iboot_version": "iBoot-10151.42.2~51",
+        "ios_version": "17.1 beta 3",
+        "build_number": "21B5066a"
+    },
+    {
+        "iboot_version": "iBoot-10151.42.2~50",
+        "ios_version": "17.1 RC",
+        "build_number": "21B74"
+    },
+    {
+        "iboot_version": "iBoot-10151.42.2~50",
+        "ios_version": "17.1 RC 2",
+        "build_number": "21B77"
+    },
+    {
+        "iboot_version": "iBoot-10151.42.2~50",
+        "ios_version": "17.1",
+        "build_number": "21B74 & 21B80"
+    },
+    {
+        "iboot_version": "iBoot-10151.42.2~50",
+        "ios_version": "17.1.1",
+        "build_number": "21B91"
+    },
+    {
+        "iboot_version": "iBoot-10151.42.2~50",
+        "ios_version": "17.1.2",
+        "build_number": "21B101"
+    },
+    {
+        "iboot_version": "iBoot-10151.60.43~62",
+        "ios_version": "17.2 beta",
+        "build_number": "21C5029g"
+    },
+    {
+        "iboot_version": "iBoot-10151.60.47.0.1",
+        "ios_version": "17.2",
+        "build_number": "?"
+    },
+    {
+        "iboot_version": "iBoot-10151.60.55~30",
+        "ios_version": "17.2 beta 2",
+        "build_number": "21C5040g"
+    },
+    {
+        "iboot_version": "iBoot-10151.60.56~41",
+        "ios_version": "17.2 beta 3",
+        "build_number": "21C5046c"
+    },
+    {
+        "iboot_version": "iBoot-10151.62.1~11",
+        "ios_version": "17.2 beta 4",
+        "build_number": "21C5054b"
+    },
+    {
+        "iboot_version": "iBoot-10151.62.1~7",
+        "ios_version": "17.2 RC",
+        "build_number": "21C62"
+    },
+    {
+        "iboot_version": "iBoot-10151.62.1~7",
+        "ios_version": "17.2",
+        "build_number": "21C62"
+    },
+    {
+        "iboot_version": "iBoot-10151.62.1~7",
+        "ios_version": "17.2.1",
+        "build_number": "21C66"
+    },
+    {
+        "iboot_version": "iBoot-10151.80.6~239",
+        "ios_version": "17.3 beta",
+        "build_number": "21D5026f"
+    },
+    {
+        "iboot_version": "iBoot-10151.80.20~15",
+        "ios_version": "17.3 beta 2",
+        "build_number": "21D5036c"
+    },
+    {
+        "iboot_version": "iBoot-10151.80.20~85",
+        "ios_version": "17.3 beta 3",
+        "build_number": "21D5044a"
+    },
+    {
+        "iboot_version": "iBoot-10151.80.20~60",
+        "ios_version": "17.3 RC",
+        "build_number": "21D50"
+    },
+    {
+        "iboot_version": "iBoot-10151.80.20~60",
+        "ios_version": "17.3",
+        "build_number": "21D50"
+    },
+    {
+        "iboot_version": "iBoot-10151.80.20~60",
+        "ios_version": "17.3.1",
+        "build_number": "21D61"
+    },
+    {
+        "iboot_version": "iBoot-10151.100.738.0.1~307",
+        "ios_version": "17.4 beta",
+        "build_number": "21E5184i"
+    },
+    {
+        "iboot_version": "iBoot-10151.100.738.0.1~307",
+        "ios_version": "17.4 beta",
+        "build_number": "21E5184k"
+    },
+    {
+        "iboot_version": "iBoot-10151.100.753~115",
+        "ios_version": "17.4 beta 2",
+        "build_number": "21E5195e"
+    },
+    {
+        "iboot_version": "iBoot-10151.100.756~162",
+        "ios_version": "17.4 beta 3",
+        "build_number": "21E5200d"
+    },
+    {
+        "iboot_version": "iBoot-10151.102.2~64",
+        "ios_version": "17.4 beta 4",
+        "build_number": "21E5209b"
+    },
+    {
+        "iboot_version": "iBoot-10151.102.2~86",
+        "ios_version": "17.4 RC",
+        "build_number": "21E217"
+    },
+    {
+        "iboot_version": "iBoot-10151.102.2~86",
+        "ios_version": "17.4",
+        "build_number": "21E219"
+    },
+    {
+        "iboot_version": "iBoot-10151.102.2~205",
+        "ios_version": "17.4.1",
+        "build_number": "21E236 & 21E237"
+    },
+    {
+        "iboot_version": "iBoot-10151.120.125.0.2~27",
+        "ios_version": "17.5 beta",
+        "build_number": "21F5048f"
+    },
+    {
+        "iboot_version": "iBoot-10151.120.136~13",
+        "ios_version": "17.5 beta 2",
+        "build_number": "21F5058e"
+    },
+    {
+        "iboot_version": "iBoot-10151.120.136~179",
+        "ios_version": "17.5 beta 3",
+        "build_number": "21F5063f"
+    },
+    {
+        "iboot_version": "iBoot-10151.122.2~2",
+        "ios_version": "17.5 beta 4",
+        "build_number": "21F5073b"
+    },
+    {
+        "iboot_version": "iBoot-10151.122.3~1",
+        "ios_version": "17.5 RC",
+        "build_number": "21F79"
+    },
+    {
+        "iboot_version": "iBoot-10151.122.3~1",
+        "ios_version": "17.5",
+        "build_number": "21F79"
+    },
+    {
+        "iboot_version": "iBoot-10151.122.4~1",
+        "ios_version": "17.5",
+        "build_number": "21F84"
+    },
+    {
+        "iboot_version": "iBoot-10151.122.5~1",
+        "ios_version": "17.5.1",
+        "build_number": "21F90 & 21F91"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.18~11",
+        "ios_version": "17.6 beta",
+        "build_number": "21G5052e"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~146",
+        "ios_version": "17.6 beta 2",
+        "build_number": "21G5061c"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~244",
+        "ios_version": "17.6 beta 3",
+        "build_number": "21G5066d"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~333",
+        "ios_version": "17.6 beta 4",
+        "build_number": "21G5075a"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~287",
+        "ios_version": "17.6 RC",
+        "build_number": "21G79"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~287",
+        "ios_version": "17.6",
+        "build_number": "21G80"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~287",
+        "ios_version": "17.6.1",
+        "build_number": "21G93 & 21G101"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~389",
+        "ios_version": "17.7 RC",
+        "build_number": "21H16"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~389",
+        "ios_version": "17.7",
+        "build_number": "21H16"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~389",
+        "ios_version": "17.7.1 RC",
+        "build_number": "21H216"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~389",
+        "ios_version": "17.7.1",
+        "build_number": "21H216"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~389",
+        "ios_version": "17.7.2",
+        "build_number": "21H221"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~389",
+        "ios_version": "17.7.3 RC",
+        "build_number": "21H312"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~389",
+        "ios_version": "17.7.3",
+        "build_number": "21H312"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~389",
+        "ios_version": "17.7.4 RC",
+        "build_number": "21H414"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~389",
+        "ios_version": "17.7.4",
+        "build_number": "21H414"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~389",
+        "ios_version": "17.7.5",
+        "build_number": "21H420"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~389",
+        "ios_version": "17.7.6 RC",
+        "build_number": "21H423"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~389",
+        "ios_version": "17.7.6",
+        "build_number": "21H423"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~389",
+        "ios_version": "17.7.7 RC",
+        "build_number": "21H433"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~389",
+        "ios_version": "17.7.7",
+        "build_number": "21H433"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~389",
+        "ios_version": "17.7.8",
+        "build_number": "21H440"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~389",
+        "ios_version": "17.7.9 RC",
+        "build_number": "21H446"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~389",
+        "ios_version": "17.7.9",
+        "build_number": "21H446"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~389",
+        "ios_version": "17.7.10",
+        "build_number": "21H450"
+    },
+    {
+        "iboot_version": "iBoot-10151.140.19~389",
+        "ios_version": "17.7.11",
+        "build_number": "21H461"
+    },
+    {
+        "iboot_version": "iBoot-11881.0.80.502.1~2",
+        "ios_version": "18.0 beta",
+        "build_number": "22A5282m"
+    },
+    {
+        "iboot_version": "iBoot-11881.0.193.0.1~36",
+        "ios_version": "18.0 beta 2",
+        "build_number": "22A5297f"
+    },
+    {
+        "iboot_version": "iBoot-11881.0.224.0.2~1030",
+        "ios_version": "18.0 beta 3",
+        "build_number": "22A5307f & 22A5307i"
+    },
+    {
+        "iboot_version": "iBoot-11881.0.285.0.3~35",
+        "ios_version": "18.0 beta 4",
+        "build_number": "22A5316j & 22A5316k"
+    },
+    {
+        "iboot_version": "iBoot-11881.0.344.0.4~59",
+        "ios_version": "18.0 beta 5",
+        "build_number": "22A5326f"
+    },
+    {
+        "iboot_version": "iBoot-11881.2.7~3",
+        "ios_version": "18.0 beta 6",
+        "build_number": "22A5338b"
+    },
+    {
+        "iboot_version": "iBoot-11881.2.9~3",
+        "ios_version": "18.0 beta 7",
+        "build_number": "22A5346a"
+    },
+    {
+        "iboot_version": "iBoot-11881.2.10~5",
+        "ios_version": "18.0 beta 8",
+        "build_number": "22A5350a"
+    },
+    {
+        "iboot_version": "iBoot-11881.2.10~1",
+        "ios_version": "18.0 RC",
+        "build_number": "22A3354"
+    },
+    {
+        "iboot_version": "iBoot-11881.2.10~1",
+        "ios_version": "18.0",
+        "build_number": "22A3351 & 22A3354"
+    },
+    {
+        "iboot_version": "iBoot-11881.2.11~1",
+        "ios_version": "18.0.1",
+        "build_number": "22A3370"
+    },
+    {
+        "iboot_version": "iBoot-11881.2.11~17",
+        "ios_version": "18.0.1",
+        "build_number": "22A8380"
+    },
+    {
+        "iboot_version": "iBoot-11881.0.285.0.3~32",
+        "ios_version": "18.1 beta",
+        "build_number": "22B5007p"
+    },
+    {
+        "iboot_version": "iBoot-11881.40.88~14",
+        "ios_version": "18.1 beta 2",
+        "build_number": "22B5023e"
+    },
+    {
+        "iboot_version": "iBoot-11881.40.110~3",
+        "ios_version": "18.1 beta 3",
+        "build_number": "22B5034e"
+    },
+    {
+        "iboot_version": "iBoot-11881.40.110~130",
+        "ios_version": "18.1 beta 3",
+        "build_number": "22B5034o"
+    },
+    {
+        "iboot_version": "iBoot-11881.40.128~66",
+        "ios_version": "18.1 beta 4",
+        "build_number": "22B5045g & 22B5045h"
+    },
+    {
+        "iboot_version": "iBoot-11881.40.153.502.1~1",
+        "ios_version": "18.1 beta 5",
+        "build_number": "22B5054e"
+    },
+    {
+        "iboot_version": "iBoot-11881.40.163~64",
+        "ios_version": "18.1 beta 6",
+        "build_number": "22B5069a"
+    },
+    {
+        "iboot_version": "iBoot-11881.40.163~64",
+        "ios_version": "18.1 beta 7",
+        "build_number": "22B5075a"
+    },
+    {
+        "iboot_version": "iBoot-11881.40.163~61",
+        "ios_version": "18.1 RC",
+        "build_number": "22B82"
+    },
+    {
+        "iboot_version": "iBoot-11881.40.163~61",
+        "ios_version": "18.1",
+        "build_number": "22B83"
+    },
+    {
+        "iboot_version": "iBoot-11881.40.163~61",
+        "ios_version": "18.1.1",
+        "build_number": "22B91"
+    },
+    {
+        "iboot_version": "iBoot-11881.60.577.0.2~233",
+        "ios_version": "18.2 beta",
+        "build_number": "22C5109p"
+    },
+    {
+        "iboot_version": "iBoot-11881.60.606.502.1~1",
+        "ios_version": "18.2 beta 2",
+        "build_number": "22C5125e"
+    },
+    {
+        "iboot_version": "iBoot-11881.60.608.502.1~1",
+        "ios_version": "18.2 beta 3",
+        "build_number": "22C5131e"
+    },
+    {
+        "iboot_version": "iBoot-11881.62.2~2",
+        "ios_version": "18.2 beta 4",
+        "build_number": "22C5142a"
+    },
+    {
+        "iboot_version": "iBoot-11881.62.2~1",
+        "ios_version": "18.2 RC",
+        "build_number": "22C150"
+    },
+    {
+        "iboot_version": "iBoot-11881.62.2~1",
+        "ios_version": "18.2.1",
+        "build_number": "22C161"
+    },
+    {
+        "iboot_version": "iBoot-11881.80.44~18",
+        "ios_version": "18.3 beta",
+        "build_number": "22D5034e"
+    },
+    {
+        "iboot_version": "iBoot-11881.80.54.0.2~26",
+        "ios_version": "18.3 beta 2",
+        "build_number": "22D5040d"
+    },
+    {
+        "iboot_version": "iBoot-11881.80.57~107",
+        "ios_version": "18.3 beta 3",
+        "build_number": "22D5055b"
+    },
+    {
+        "iboot_version": "iBoot-11881.80.57~171",
+        "ios_version": "18.3 RC",
+        "build_number": "22D60"
+    },
+    {
+        "iboot_version": "iBoot-11881.80.57~171",
+        "ios_version": "18.3",
+        "build_number": "22D63 & 22D64"
+    },
+    {
+        "iboot_version": "iBoot-11881.80.57~171",
+        "ios_version": "18.3.1",
+        "build_number": "22D72"
+    },
+    {
+        "iboot_version": "iBoot-11881.80.57~36",
+        "ios_version": "18.3.1",
+        "build_number": "22D8075"
+    },
+    {
+        "iboot_version": "iBoot-11881.80.57~171",
+        "ios_version": "18.3.2",
+        "build_number": "22D82"
+    },
+    {
+        "iboot_version": "iBoot-11881.80.57~37",
+        "ios_version": "18.3.2",
+        "build_number": "22D2082"
+    },
+    {
+        "iboot_version": "iBoot-11881.80.57~36",
+        "ios_version": "18.3.2",
+        "build_number": "22D8082"
+    },
+    {
+        "iboot_version": "iBoot-11881.100.964.502.1~4",
+        "ios_version": "18.4 beta",
+        "build_number": "22E5200s"
+    },
+    {
+        "iboot_version": "iBoot-11881.100.991.0.1~336",
+        "ios_version": "18.4 beta 2",
+        "build_number": "22E5216h"
+    },
+    {
+        "iboot_version": "iBoot-11881.100.993~12",
+        "ios_version": "18.4 beta 3",
+        "build_number": "22E5222f"
+    },
+    {
+        "iboot_version": "iBoot-11881.100.993~130",
+        "ios_version": "18.4 beta 4",
+        "build_number": "22E5232a"
+    },
+    {
+        "iboot_version": "iBoot-11881.100.993~197",
+        "ios_version": "18.4 RC",
+        "build_number": "22E239"
+    },
+    {
+        "iboot_version": "iBoot-11881.100.993~197",
+        "ios_version": "18.4 RC 2",
+        "build_number": "22E240"
+    },
+    {
+        "iboot_version": "iBoot-11881.100.993~197",
+        "ios_version": "18.4",
+        "build_number": "22E240"
+    },
+    {
+        "iboot_version": "iBoot-11881.100.993~197",
+        "ios_version": "18.4.1",
+        "build_number": "22E252"
+    },
+    {
+        "iboot_version": "iBoot-11881.120.91.0.1~15",
+        "ios_version": "18.5 beta",
+        "build_number": "22F5042g"
+    },
+    {
+        "iboot_version": "iBoot-11881.120.111.0.1~12",
+        "ios_version": "18.5 beta 2",
+        "build_number": "22F5053f"
+    },
+    {
+        "iboot_version": "iBoot-11881.120.116.502.1~1",
+        "ios_version": "18.5 beta 3",
+        "build_number": "22F5053j"
+    },
+    {
+        "iboot_version": "iBoot-11881.122.1~6",
+        "ios_version": "18.5 beta 4",
+        "build_number": "22F5068a"
+    },
+    {
+        "iboot_version": "iBoot-11881.122.1~5",
+        "ios_version": "18.5 RC",
+        "build_number": "22F75"
+    },
+    {
+        "iboot_version": "iBoot-11881.122.1~5",
+        "ios_version": "18.5",
+        "build_number": "22F76"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.89~103",
+        "ios_version": "18.6 beta",
+        "build_number": "22G5054d"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.90.0.1~21",
+        "ios_version": "18.6 beta 2",
+        "build_number": "22G5064d"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.95~36",
+        "ios_version": "18.6 beta 3",
+        "build_number": "22G5073b"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96~64",
+        "ios_version": "18.6 RC",
+        "build_number": "22G84"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96~64",
+        "ios_version": "18.6",
+        "build_number": "22G86"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96~64",
+        "ios_version": "18.6.1",
+        "build_number": "22G90"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96~64",
+        "ios_version": "18.6.2",
+        "build_number": "22G100"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96~140",
+        "ios_version": "18.7 RC",
+        "build_number": "22H20"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96~140",
+        "ios_version": "18.7",
+        "build_number": "22H20"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96~140",
+        "ios_version": "18.7.1",
+        "build_number": "22H31"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96~142",
+        "ios_version": "18.7.2 RC",
+        "build_number": "22H123"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96~142",
+        "ios_version": "18.7.2",
+        "build_number": "22H124"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96~142",
+        "ios_version": "18.7.3 RC",
+        "build_number": "22H217"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96~142",
+        "ios_version": "18.7.3",
+        "build_number": "22H217"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96~142",
+        "ios_version": "18.7.4",
+        "build_number": "22H218"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96~142",
+        "ios_version": "18.7.5 RC",
+        "build_number": "22H311"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96~142",
+        "ios_version": "18.7.5",
+        "build_number": "22H311"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96~142",
+        "ios_version": "18.7.6",
+        "build_number": "22H320"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96.700.1~1",
+        "ios_version": "18.7.7 RC",
+        "build_number": "22H333"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96.700.1~1",
+        "ios_version": "18.7.7",
+        "build_number": "22H333"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96.700.1~1",
+        "ios_version": "18.7.7",
+        "build_number": "22H340"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96.700.1~1",
+        "ios_version": "18.7.8",
+        "build_number": "22H352"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96.700.1~3",
+        "ios_version": "18.7.9 RC",
+        "build_number": "22H355"
+    },
+    {
+        "iboot_version": "iBoot-11881.140.96.700.1~3",
+        "ios_version": "18.7.9",
+        "build_number": "22H355"
+    },
+    {
+        "iboot_version": "iBoot-13822.0.88.0.3~158",
+        "ios_version": "26.0 beta",
+        "build_number": "23A5260n"
+    },
+    {
+        "iboot_version": "iBoot-13822.0.88.0.3~178",
+        "ios_version": "26.0 beta",
+        "build_number": "23A5260u"
+    },
+    {
+        "iboot_version": "iBoot-13822.0.166.0.1~29",
+        "ios_version": "26.0 beta 2",
+        "build_number": "23A5276f"
+    },
+    {
+        "iboot_version": "iBoot-13822.0.194.0.2~511",
+        "ios_version": "26.0 beta 3",
+        "build_number": "23A5287g"
+    },
+    {
+        "iboot_version": "iBoot-13822.0.233~384",
+        "ios_version": "26.0 beta 4",
+        "build_number": "23A5297i"
+    },
+    {
+        "iboot_version": "iBoot-13822.0.233~384",
+        "ios_version": "26.0 beta 4",
+        "build_number": "23A5297m"
+    },
+    {
+        "iboot_version": "iBoot-13822.0.233~384",
+        "ios_version": "26.0 beta 4",
+        "build_number": "23A5297n"
+    },
+    {
+        "iboot_version": "iBoot-13822.0.277.0.3~60",
+        "ios_version": "26.0 beta 5",
+        "build_number": "23A5308g"
+    },
+    {
+        "iboot_version": "iBoot-13822.2.9~5",
+        "ios_version": "26.0 beta 6",
+        "build_number": "23A5318c"
+    },
+    {
+        "iboot_version": "iBoot-13822.2.9~5",
+        "ios_version": "26.0 beta 6",
+        "build_number": "23A5318f"
+    },
+    {
+        "iboot_version": "iBoot-13822.2.12~46",
+        "ios_version": "26.0 beta 7",
+        "build_number": "23A5326a"
+    },
+    {
+        "iboot_version": "iBoot-13822.2.13~5",
+        "ios_version": "26.0 beta 8",
+        "build_number": "23A5330a"
+    },
+    {
+        "iboot_version": "iBoot-13822.2.13~162",
+        "ios_version": "26.0 beta 9",
+        "build_number": "23A5336a"
+    },
+    {
+        "iboot_version": "iBoot-13822.2.13~2",
+        "ios_version": "26.0",
+        "build_number": "23A330"
+    },
+    {
+        "iboot_version": "iBoot-13822.2.13~161",
+        "ios_version": "26.0 RC",
+        "build_number": "23A340"
+    },
+    {
+        "iboot_version": "iBoot-13822.2.13~161",
+        "ios_version": "26.0",
+        "build_number": "23A341"
+    },
+    {
+        "iboot_version": "iBoot-13822.2.13~302",
+        "ios_version": "26.0",
+        "build_number": "23A345"
+    },
+    {
+        "iboot_version": "iBoot-13822.2.13~302",
+        "ios_version": "26.0.1",
+        "build_number": "23A355"
+    },
+    {
+        "iboot_version": "iBoot-13822.2.13~460",
+        "ios_version": "26.0.1",
+        "build_number": "23A8464"
+    },
+    {
+        "iboot_version": "iBoot-13822.2.13~460",
+        "ios_version": "26.0.1",
+        "build_number": "23A8466"
+    },
+    {
+        "iboot_version": "iBoot-13822.40.85~19",
+        "ios_version": "26.1 beta",
+        "build_number": "23B5044l"
+    },
+    {
+        "iboot_version": "iBoot-13822.40.107.0.1~30",
+        "ios_version": "26.1 beta 2",
+        "build_number": "23B5059e"
+    },
+    {
+        "iboot_version": "iBoot-13822.40.110.502.1~2",
+        "ios_version": "26.1 beta 3",
+        "build_number": "23B5064e"
+    },
+    {
+        "iboot_version": "iBoot-13822.42.2~8",
+        "ios_version": "26.1 beta 4",
+        "build_number": "23B5073a"
+    },
+    {
+        "iboot_version": "iBoot-13822.42.2~5",
+        "ios_version": "26.1 RC",
+        "build_number": "23B82"
+    },
+    {
+        "iboot_version": "iBoot-13822.42.2~5",
+        "ios_version": "26.1",
+        "build_number": "23B85"
+    },
+    {
+        "iboot_version": "iBoot-13822.60.24.0.1~402",
+        "ios_version": "26.2 beta",
+        "build_number": "23C5027f"
+    },
+    {
+        "iboot_version": "iBoot-13822.60.24.0.4~36",
+        "ios_version": "26.2 beta 2",
+        "build_number": "23C5033h"
+    },
+    {
+        "iboot_version": "iBoot-13822.62.4~17",
+        "ios_version": "26.2 beta 3",
+        "build_number": "23C5044b"
+    },
+    {
+        "iboot_version": "iBoot-13822.62.5~1",
+        "ios_version": "26.2 RC",
+        "build_number": "23C52"
+    },
+    {
+        "iboot_version": "iBoot-13822.62.5~1",
+        "ios_version": "26.2 RC 2",
+        "build_number": "23C54"
+    },
+    {
+        "iboot_version": "iBoot-13822.62.5~1",
+        "ios_version": "26.2",
+        "build_number": "23C55"
+    },
+    {
+        "iboot_version": "iBoot-13822.62.5~413",
+        "ios_version": "26.2.1",
+        "build_number": "23C71"
+    },
+    {
+        "iboot_version": "iBoot-13822.80.393~14",
+        "ios_version": "26.3 beta",
+        "build_number": "23D5089e"
+    },
+    {
+        "iboot_version": "iBoot-13822.80.406~195",
+        "ios_version": "26.3 beta 2",
+        "build_number": "23D5103d"
+    },
+    {
+        "iboot_version": "iBoot-13822.80.422.502.1~2",
+        "ios_version": "26.3 beta 3",
+        "build_number": "23D5114d"
+    },
+    {
+        "iboot_version": "iBoot-13822.82.4~2",
+        "ios_version": "26.3 RC",
+        "build_number": "23D125"
+    },
+    {
+        "iboot_version": "iBoot-13822.82.4~2",
+        "ios_version": "26.3",
+        "build_number": "23D127"
+    },
+    {
+        "iboot_version": "iBoot-13822.92.2~5",
+        "ios_version": "26.3.1",
+        "build_number": "23D8133"
+    },
+    {
+        "iboot_version": "iBoot-13822.100.791.502.1~2",
+        "ios_version": "26.4 beta",
+        "build_number": "23E5207q"
+    },
+    {
+        "iboot_version": "iBoot-13822.100.801~918mBoot-18000.100.10.0.1",
+        "ios_version": "26.4 beta 2",
+        "build_number": "23E5218e"
+    },
+    {
+        "iboot_version": "iBoot-13822.100.801~2224mBoot-18000.100.13",
+        "ios_version": "26.4 beta 3",
+        "build_number": "23E5223f"
+    },
+    {
+        "iboot_version": "iBoot-13822.100.801~2224mBoot-18000.100.13",
+        "ios_version": "26.4 beta 3",
+        "build_number": "23E5223k"
+    },
+    {
+        "iboot_version": "iBoot-13822.102.1~28mBoot-18000.101.6",
+        "ios_version": "26.4 beta 4",
+        "build_number": "23E5234a"
+    },
+    {
+        "iboot_version": "iBoot-13822.102.1~27mBoot-18000.102.4",
+        "ios_version": "26.4 RC",
+        "build_number": "23E244"
+    },
+    {
+        "iboot_version": "iBoot-13822.102.1~171mBoot-18000.102.4",
+        "ios_version": "26.4",
+        "build_number": "23E246"
+    },
+    {
+        "iboot_version": "iBoot-13822.102.1~171mBoot-18000.102.4",
+        "ios_version": "26.4.1",
+        "build_number": "23E254"
+    },
+    {
+        "iboot_version": "iBoot-13822.102.1~171mBoot-18000.102.4",
+        "ios_version": "26.4.2",
+        "build_number": "23E261"
+    },
+    {
+        "iboot_version": "iBoot-13822.120.4~481mBoot-18000.120.27",
+        "ios_version": "26.5 beta",
+        "build_number": "23F5043g"
+    },
+    {
+        "iboot_version": "iBoot-13822.120.4~481mBoot-18000.120.27",
+        "ios_version": "26.5 beta",
+        "build_number": "23F5043k"
+    },
+    {
+        "iboot_version": "iBoot-13822.120.4~1033mBoot-18000.120.31.502.1",
+        "ios_version": "26.5 beta 2",
+        "build_number": "23F5054h"
+    },
+    {
+        "iboot_version": "iBoot-13822.120.5~138mBoot-18000.120.33.0.1",
+        "ios_version": "26.5 beta 3",
+        "build_number": "23F5059e"
+    },
+    {
+        "iboot_version": "iBoot-13822.120.5~308mBoot-18000.120.36",
+        "ios_version": "26.5 beta 4",
+        "build_number": "23F5069b"
+    },
+    {
+        "iboot_version": "iBoot-13822.120.5~326mBoot-18000.120.36",
+        "ios_version": "26.5 RC",
+        "build_number": "23F75"
+    },
+    {
+        "iboot_version": "iBoot-13822.120.5~326mBoot-18000.120.36",
+        "ios_version": "26.5 RC 2",
+        "build_number": "23F77"
+    },
+    {
+        "iboot_version": "iBoot-13822.120.5~326mBoot-18000.120.36",
+        "ios_version": "26.5",
+        "build_number": "23F77"
+    },
+    {
+        "iboot_version": "iBoot-13822.120.5~326mBoot-18000.122.1",
+        "ios_version": "26.5.1",
+        "build_number": "23F81"
+    },
+    {
+        "iboot_version": "iBoot-13822.120.5~326mBoot-18000.122.4",
+        "ios_version": "26.5.2",
+        "build_number": "23F84"
+    },
+    {
+        "iboot_version": "iBoot-13822.120.5~875mBoot-18000.160.9.502.1",
+        "ios_version": "26.6 beta",
+        "build_number": "23G5028e"
+    },
+    {
+        "iboot_version": "iBoot-13822.120.5~1360mBoot-18000.160.14",
+        "ios_version": "26.6 beta 2",
+        "build_number": "23G5043d"
+    },
+    {
+        "iboot_version": "iBoot-13822.120.5~1574mBoot-18000.160.14.0.1",
+        "ios_version": "26.6 beta 3",
+        "build_number": "23G5052d"
+    },
+    {
+        "iboot_version": "iBoot-13822.120.5~1807mBoot-18000.160.17",
+        "ios_version": "26.6 beta 4",
+        "build_number": "23G5057c"
+    },
+    {
+        "iboot_version": "iBoot-13822.120.5~2043mBoot-18000.162.5",
+        "ios_version": "26.6 beta 5",
+        "build_number": "23G5065a"
+    },
+    {
+        "iboot_version": "iBoot-15376~13347mBoot-20356.0.0.502.1",
+        "ios_version": "27.0 beta",
+        "build_number": "24A5355q"
+    },
+    {
+        "iboot_version": "iBoot-15384~5766mBoot-20457.0.13.0.11",
+        "ios_version": "27.0 beta 2",
+        "build_number": "24A5370h"
+    },
+    {
+        "iboot_version": "iBoot-15386~500mBoot-20457.0.77.0.2",
+        "ios_version": "27.0 beta 3",
+        "build_number": "24A5380h & 24A5380l"
+    }
+]
